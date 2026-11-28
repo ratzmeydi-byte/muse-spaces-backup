@@ -1,24 +1,31 @@
-# 空间备份 · 2026-11-25
+# 空间备份 · 2026-11-28
 
-备份了账号里现有的 4 个空间（目录里查到的全部）。空间本身跟着账号走，换号码不影响；这份是数据快照，万一账号出问题，按这里面的内容可以重建。
+这是 Johan 在 Muse 里全部空间的数据备份，2026-11-28 导出，存在这个私有仓库里。
 
-## 文件清单
+先说清备份的是什么：备的是每个空间里存的**数据**（你填的、标的、记的东西），不是空间本身的程序。空间是跟着 Muse 账号走的，账号在，空间就在；这份备份防的是数据出问题时能照着恢复。
 
-| 文件 | 空间 | 内容 |
-|---|---|---|
-| xianyu-monitor/xianyu-monitor.json | 闲鱼智能监控系统 | 2 个任务、7 条符合结果、20 条运行日志、0 个账号 |
-| muse-skills/muse-skills-300.json | Muse 技能库 · 300 条 | 300 条技能完整目录 + 分类 + 你的笔记/收藏/已试状态 |
-| muse-skills/muse-skills-user-state.md | Muse 技能库 · 300 条 | 只有你的个人标记（2 条笔记：001 京东保价、144 12306 抢票） |
-| overseas-platforms/overseas-platforms.json | 出海搞钱平台收藏 | 主攻 3 个：Reddit、TikTok Creative Center、Product Hunt；打卡和笔记为空 |
-| airport-residential-ip/airport-residential-ip.json | 万人机场爆改家宽 IP | 清单全未勾选、配置为空 |
+## 这次备了 11 个空间
 
-## 恢复方法
+- `overseas-platforms/`——出海搞钱平台收藏：主攻的 3 个平台（Reddit、TikTok Creative Center、Product Hunt）。打卡和笔记目前是空的。
+- `muse-skills/`——Muse 技能库 · 300 条：300 条技能全文，外加你在哪条上留的备注、收藏、试过标记（都存在同一个文件里）。
+- `airport-residential-ip/`——万人机场爆改家宽 IP：清单进度和配置，目前都是空的。
+- `xianyu-monitor/`——闲鱼智能监控系统：2 个任务、7 条大同电锅结果、20 条运行记录。
+- `shadowrocket/`——Shadowrocket 模块合集：装了哪个、每套的备注，目前没标已装、没备注。
+- `ipv64-domains/`——IPv64 免费域名：账号和 3 个 shuanghai 域名。
+- `weibo-draws/`——还在等开奖：60 个等开奖的，一个不少，全是「等开奖」状态。
+- `muse-usage/`——Muse 用量：用量快照和那份 7 天审计记录。
+- `forum-panel/`——全网论坛情报面板：7 个论坛的帖子和羊毛（导出时 86 帖）。
+- `firecrawl-mcp/`——Firecrawl 免费 MCP：4 个客户端的接入进度，都还没接。
+- `scrapling-space/`——Scrapling 安装档案：3 条抓取记录；抓取任务、定时监控目前是空的。
 
-- 技能库目录来自 GitHub（jasonbitsmith/muse-skills），可以重新同步；你的笔记、收藏、已试状态在 muse-skills/muse-skills-user-state.md 里，照着重新填就行。
-- 闲鱼的任务和 7 条结果都在 xianyu-monitor/xianyu-monitor.json 里，含链接、价格、评分和理由，重建任务后把结果重新记入即可。
-- 出海的主攻 3 个在 overseas-platforms/overseas-platforms.json 里。
-- 机场空间备份时是空的，不用恢复。
+## 有 3 个空间这次没备上
 
-## 另外的官方备份
+京东黑枸杞分析、Geo-Sleuth 照片定位、Scrapling 项目介绍这三个，在空间目录里已经找不到了，没法导出。它们当初建好后一直是空的，没往里存过东西，所以没有数据损失。
 
-Muse 设置 → Data controls → Download your agent data，可以导出一份账号数据。建议换号前也做一份。
+## 怎么恢复
+
+哪个空间的数据坏了，就把对应文件夹的 json 文件发给 Muse，说一句「照这个恢复」，Muse 会把数据重新写回空间里。
+
+## 上一次备份
+
+2026-11-25 的第一份备份也在这个仓库里（当时只有 4 个空间）。这次的文件有同名的直接盖掉了旧版，内容以这份 2026-11-28 的为准。
