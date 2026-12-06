@@ -1,1 +1,8 @@
-{"checks":{"decide":false,"read":false,"verify":false},"note":""}
+{
+  "checks": {
+    "read": false,
+    "decide": false,
+    "verify": false
+  },
+  "note": ""
+}
