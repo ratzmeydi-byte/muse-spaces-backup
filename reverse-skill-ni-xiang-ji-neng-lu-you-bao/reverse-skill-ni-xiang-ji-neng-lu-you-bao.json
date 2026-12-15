@@ -1,0 +1,27 @@
+{
+  "slug": "reverse-skill-ni-xiang-ji-neng-lu-you-bao",
+  "exported_at": "2026-12-15",
+  "actions": {
+    "getstate": {
+      "checklist": [
+        {
+          "done": false,
+          "stepKey": "readme"
+        },
+        {
+          "done": false,
+          "stepKey": "routing"
+        },
+        {
+          "done": false,
+          "stepKey": "install"
+        },
+        {
+          "done": false,
+          "stepKey": "practice"
+        }
+      ],
+      "note": ""
+    }
+  }
+}

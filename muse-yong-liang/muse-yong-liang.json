@@ -1,0 +1,414 @@
+{
+  "slug": "muse-yong-liang",
+  "exported_at": "2026-12-15",
+  "actions": {
+    "getdashboard": {
+      "history": [
+        {
+          "captured_at": "2026-12-15T00:43:15.833Z",
+          "id": 19,
+          "plan_status": "免费版，无订阅",
+          "usage_percent": 8
+        },
+        {
+          "captured_at": "2026-12-14T00:43:13.284Z",
+          "id": 18,
+          "plan_status": "免费版，无订阅",
+          "usage_percent": 21
+        },
+        {
+          "captured_at": "2026-12-13T00:43:17.547Z",
+          "id": 17,
+          "plan_status": "免费版，无订阅",
+          "usage_percent": 13
+        },
+        {
+          "captured_at": "2026-12-12T00:43:12.301Z",
+          "id": 16,
+          "plan_status": "免费版，无订阅",
+          "usage_percent": 11
+        },
+        {
+          "captured_at": "2026-12-11T00:43:07.841Z",
+          "id": 15,
+          "plan_status": "免费版，无订阅",
+          "usage_percent": 9
+        },
+        {
+          "captured_at": "2026-12-10T00:43:40.766Z",
+          "id": 14,
+          "plan_status": "免费版，无订阅",
+          "usage_percent": 6
+        },
+        {
+          "captured_at": "2026-12-09T00:43:08.043Z",
+          "id": 13,
+          "plan_status": "免费版，无订阅",
+          "usage_percent": 4
+        },
+        {
+          "captured_at": "2026-12-08T00:43:08.162Z",
+          "id": 12,
+          "plan_status": "免费版，无订阅",
+          "usage_percent": 2
+        },
+        {
+          "captured_at": "2026-12-07T00:43:16.876Z",
+          "id": 11,
+          "plan_status": "免费版，无订阅",
+          "usage_percent": 64
+        },
+        {
+          "captured_at": "2026-12-06T00:43:19.350Z",
+          "id": 10,
+          "plan_status": "免费版，无订阅",
+          "usage_percent": 48
+        },
+        {
+          "captured_at": "2026-12-05T00:43:25.204Z",
+          "id": 9,
+          "plan_status": "免费版，无订阅",
+          "usage_percent": 38
+        },
+        {
+          "captured_at": "2026-12-04T00:43:33.206Z",
+          "id": 8,
+          "plan_status": "免费版，无订阅",
+          "usage_percent": 7
+        },
+        {
+          "captured_at": "2026-12-03T00:43:16.495Z",
+          "id": 7,
+          "plan_status": "免费版，无订阅",
+          "usage_percent": 5
+        },
+        {
+          "captured_at": "2026-12-02T00:43:36.865Z",
+          "id": 6,
+          "plan_status": "免费版，无订阅",
+          "usage_percent": 4
+        },
+        {
+          "captured_at": "2026-12-01T00:43:55.049Z",
+          "id": 5,
+          "plan_status": "免费版，无订阅",
+          "usage_percent": 2
+        },
+        {
+          "captured_at": "2026-11-30T00:43:36.916Z",
+          "id": 4,
+          "plan_status": "免费版，无订阅",
+          "usage_percent": 48
+        },
+        {
+          "captured_at": "2026-11-29T00:43:35.374Z",
+          "id": 3,
+          "plan_status": "免费版，无订阅",
+          "usage_percent": 45
+        },
+        {
+          "captured_at": "2026-11-28T00:43:15.089Z",
+          "id": 2,
+          "plan_status": "免费版，无订阅",
+          "usage_percent": 37
+        },
+        {
+          "captured_at": "2026-11-27T00:43:10.739Z",
+          "id": 1,
+          "plan_status": "免费版，无订阅",
+          "usage_percent": 30
+        }
+      ],
+      "refresh": {
+        "last_completed_at": "2026-12-15T00:43:15.833Z",
+        "last_requested_at": "2026-12-15T00:42:49.692Z"
+      },
+      "snapshot": {
+        "captured_at": "2026-12-15T00:43:15.833Z",
+        "id": 19,
+        "plan_status": "免费版，无订阅",
+        "reset_label": "Dec 21 at 7:59 PM CST",
+        "tiers": "Power JPY 3499/月，Maximum JPY 16990/月",
+        "usage_percent": 8
+      },
+      "tasks": [
+        {
+          "cadence": "每天 00:00",
+          "enabled": true,
+          "id": 574,
+          "is_system": true,
+          "kind": "cron",
+          "name": "feed-pulse-00"
+        },
+        {
+          "cadence": "每天 01:00",
+          "enabled": true,
+          "id": 575,
+          "is_system": true,
+          "kind": "cron",
+          "name": "feed-pulse-01"
+        },
+        {
+          "cadence": "每天 02:00",
+          "enabled": true,
+          "id": 576,
+          "is_system": true,
+          "kind": "cron",
+          "name": "feed-pulse-02"
+        },
+        {
+          "cadence": "每天 03:00",
+          "enabled": true,
+          "id": 577,
+          "is_system": true,
+          "kind": "cron",
+          "name": "feed-pulse-03"
+        },
+        {
+          "cadence": "每天 04:00",
+          "enabled": true,
+          "id": 578,
+          "is_system": true,
+          "kind": "cron",
+          "name": "feed-pulse-04"
+        },
+        {
+          "cadence": "每天 05:00",
+          "enabled": true,
+          "id": 579,
+          "is_system": true,
+          "kind": "cron",
+          "name": "feed-pulse-05"
+        },
+        {
+          "cadence": "每天 06:00",
+          "enabled": true,
+          "id": 580,
+          "is_system": true,
+          "kind": "cron",
+          "name": "feed-pulse-06"
+        },
+        {
+          "cadence": "每天 07:00",
+          "enabled": true,
+          "id": 581,
+          "is_system": true,
+          "kind": "cron",
+          "name": "feed-pulse-07"
+        },
+        {
+          "cadence": "每天 08:00",
+          "enabled": true,
+          "id": 582,
+          "is_system": true,
+          "kind": "cron",
+          "name": "feed-pulse-08"
+        },
+        {
+          "cadence": "每天 09:00",
+          "enabled": true,
+          "id": 583,
+          "is_system": true,
+          "kind": "cron",
+          "name": "feed-pulse-09"
+        },
+        {
+          "cadence": "每天 10:00",
+          "enabled": true,
+          "id": 584,
+          "is_system": true,
+          "kind": "cron",
+          "name": "feed-pulse-10"
+        },
+        {
+          "cadence": "每天 11:00",
+          "enabled": true,
+          "id": 585,
+          "is_system": true,
+          "kind": "cron",
+          "name": "feed-pulse-11"
+        },
+        {
+          "cadence": "每天 12:00",
+          "enabled": true,
+          "id": 586,
+          "is_system": true,
+          "kind": "cron",
+          "name": "feed-pulse-12"
+        },
+        {
+          "cadence": "每天 13:00",
+          "enabled": true,
+          "id": 587,
+          "is_system": true,
+          "kind": "cron",
+          "name": "feed-pulse-13"
+        },
+        {
+          "cadence": "每天 14:00",
+          "enabled": true,
+          "id": 588,
+          "is_system": true,
+          "kind": "cron",
+          "name": "feed-pulse-14"
+        },
+        {
+          "cadence": "每天 15:00",
+          "enabled": true,
+          "id": 589,
+          "is_system": true,
+          "kind": "cron",
+          "name": "feed-pulse-15"
+        },
+        {
+          "cadence": "每天 16:00",
+          "enabled": true,
+          "id": 590,
+          "is_system": true,
+          "kind": "cron",
+          "name": "feed-pulse-16"
+        },
+        {
+          "cadence": "每天 17:00",
+          "enabled": true,
+          "id": 591,
+          "is_system": true,
+          "kind": "cron",
+          "name": "feed-pulse-17"
+        },
+        {
+          "cadence": "每天 18:00",
+          "enabled": true,
+          "id": 592,
+          "is_system": true,
+          "kind": "cron",
+          "name": "feed-pulse-18"
+        },
+        {
+          "cadence": "每天 19:00",
+          "enabled": true,
+          "id": 593,
+          "is_system": true,
+          "kind": "cron",
+          "name": "feed-pulse-19"
+        },
+        {
+          "cadence": "每天 20:00",
+          "enabled": true,
+          "id": 594,
+          "is_system": true,
+          "kind": "cron",
+          "name": "feed-pulse-20"
+        },
+        {
+          "cadence": "每天 21:00",
+          "enabled": true,
+          "id": 595,
+          "is_system": true,
+          "kind": "cron",
+          "name": "feed-pulse-21"
+        },
+        {
+          "cadence": "每天 22:00",
+          "enabled": true,
+          "id": 596,
+          "is_system": true,
+          "kind": "cron",
+          "name": "feed-pulse-22"
+        },
+        {
+          "cadence": "每天 23:00",
+          "enabled": true,
+          "id": 597,
+          "is_system": true,
+          "kind": "cron",
+          "name": "feed-pulse-23"
+        },
+        {
+          "cadence": "每 30 分钟",
+          "enabled": true,
+          "id": 598,
+          "is_system": false,
+          "kind": "heartbeat",
+          "name": "heartbeat"
+        },
+        {
+          "cadence": "每天 08:42",
+          "enabled": true,
+          "id": 599,
+          "is_system": false,
+          "kind": "cron",
+          "name": "muse-yong-liang-daily-refresh"
+        },
+        {
+          "cadence": "每周一次",
+          "enabled": true,
+          "id": 600,
+          "is_system": true,
+          "kind": "cron",
+          "name": "profile-image"
+        },
+        {
+          "cadence": "每天 08:34",
+          "enabled": true,
+          "id": 601,
+          "is_system": false,
+          "kind": "cron",
+          "name": "quan-wang-lun-tan-daily-refresh"
+        },
+        {
+          "cadence": "每 30 分钟",
+          "enabled": true,
+          "id": 602,
+          "is_system": false,
+          "kind": "cron",
+          "name": "scrapling-monitor-patrol"
+        },
+        {
+          "cadence": "每天 14:00",
+          "enabled": true,
+          "id": 572,
+          "is_system": false,
+          "kind": "cron",
+          "name": "免费抽奖搜索 · 午 14:00"
+        },
+        {
+          "cadence": "每天 08:00",
+          "enabled": true,
+          "id": 571,
+          "is_system": false,
+          "kind": "cron",
+          "name": "免费抽奖搜索 · 早 08:00"
+        },
+        {
+          "cadence": "每天 20:00",
+          "enabled": true,
+          "id": 573,
+          "is_system": false,
+          "kind": "cron",
+          "name": "免费抽奖搜索 · 晚 20:00"
+        },
+        {
+          "cadence": "每天 22:00",
+          "enabled": true,
+          "id": 570,
+          "is_system": false,
+          "kind": "cron",
+          "name": "免费抽奖日报 · 22:00"
+        },
+        {
+          "cadence": "每天 10:11",
+          "enabled": true,
+          "id": 569,
+          "is_system": false,
+          "kind": "cron",
+          "name": "百度网盘云添加：每天提交一条磁力"
+        }
+      ]
+    },
+    "listaudits": {
+      "entries_count": 1,
+      "note": "2026-11-26 一条 token 审计记录，正文较长，现读核对存在；完整正文见空间"
+    }
+  }
+}

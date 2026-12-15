@@ -1,0 +1,14 @@
+{
+  "slug": "find-skills-ji-neng-shang-dian",
+  "exported_at": "2026-12-15",
+  "actions": {
+    "getstate": {
+      "checks": {
+        "decide": false,
+        "read": false,
+        "verify": false
+      },
+      "note": ""
+    }
+  }
+}

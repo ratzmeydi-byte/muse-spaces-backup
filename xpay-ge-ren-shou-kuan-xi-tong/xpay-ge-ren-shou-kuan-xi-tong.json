@@ -1,0 +1,17 @@
+{
+  "slug": "xpay-ge-ren-shou-kuan-xi-tong",
+  "exported_at": "2026-12-15",
+  "actions": {
+    "getstate": {
+      "checks": {},
+      "record": {
+        "deployUrl": "",
+        "hasRecord": false,
+        "notes": "",
+        "projectName": "",
+        "updatedAt": null,
+        "version": ""
+      }
+    }
+  }
+}

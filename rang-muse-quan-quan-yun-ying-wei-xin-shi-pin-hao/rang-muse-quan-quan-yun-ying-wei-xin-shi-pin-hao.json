@@ -1,0 +1,139 @@
+{
+  "slug": "rang-muse-quan-quan-yun-ying-wei-xin-shi-pin-hao",
+  "exported_at": "2026-12-15",
+  "actions": {
+    "getchecklist": {
+      "items": [
+        {
+          "done": false,
+          "id": 1,
+          "label": "本人电脑网页端手动发布成功",
+          "phase": 1
+        },
+        {
+          "done": false,
+          "id": 2,
+          "label": "稳定出口连续多次检查一致",
+          "phase": 1
+        },
+        {
+          "done": false,
+          "id": 3,
+          "label": "Cookie 只保存在安全位置",
+          "phase": 1
+        },
+        {
+          "done": false,
+          "id": 4,
+          "label": "敏感文件权限为 600",
+          "phase": 1
+        },
+        {
+          "done": false,
+          "id": 5,
+          "label": "手机验证可以由本人接管",
+          "phase": 1
+        },
+        {
+          "done": false,
+          "id": 6,
+          "label": "选题未重复，事实已核验",
+          "phase": 2
+        },
+        {
+          "done": false,
+          "id": 7,
+          "label": "文案为 55—65 秒",
+          "phase": 2
+        },
+        {
+          "done": false,
+          "id": 8,
+          "label": "6 段画面规格统一",
+          "phase": 2
+        },
+        {
+          "done": false,
+          "id": 9,
+          "label": "普通话配音自然，无怪腔漏字",
+          "phase": 2
+        },
+        {
+          "done": false,
+          "id": 10,
+          "label": "成片为 1080×1920",
+          "phase": 2
+        },
+        {
+          "done": false,
+          "id": 11,
+          "label": "字幕无错字、无遮挡、不溢出",
+          "phase": 2
+        },
+        {
+          "done": false,
+          "id": 12,
+          "label": "上传视频和封面成功",
+          "phase": 3
+        },
+        {
+          "done": false,
+          "id": 13,
+          "label": "动态取得 clipKey 与 traceKey",
+          "phase": 3
+        },
+        {
+          "done": false,
+          "id": 14,
+          "label": "创建响应成功",
+          "phase": 3
+        },
+        {
+          "done": false,
+          "id": 15,
+          "label": "视频列表确认最新内容",
+          "phase": 3
+        },
+        {
+          "done": false,
+          "id": 16,
+          "label": "去重账本写入成功",
+          "phase": 3
+        },
+        {
+          "done": false,
+          "id": 17,
+          "label": "时区明确为 Asia/Shanghai",
+          "phase": 4
+        },
+        {
+          "done": false,
+          "id": 18,
+          "label": "早晚任务互相去重",
+          "phase": 4
+        },
+        {
+          "done": false,
+          "id": 19,
+          "label": "停止条件已写入任务",
+          "phase": 4
+        },
+        {
+          "done": false,
+          "id": 20,
+          "label": "成功和失败都能报告",
+          "phase": 4
+        },
+        {
+          "done": false,
+          "id": 21,
+          "label": "结果未知时不会自动重发",
+          "phase": 4
+        }
+      ]
+    },
+    "listnotes": {
+      "notes": []
+    }
+  }
+}

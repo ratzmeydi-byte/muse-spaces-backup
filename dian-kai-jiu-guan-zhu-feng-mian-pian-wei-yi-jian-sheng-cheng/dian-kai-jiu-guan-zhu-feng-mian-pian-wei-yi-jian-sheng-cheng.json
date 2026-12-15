@@ -1,0 +1,40 @@
+{
+  "slug": "dian-kai-jiu-guan-zhu-feng-mian-pian-wei-yi-jian-sheng-cheng",
+  "exported_at": "2026-12-15",
+  "actions": {
+    "getmarks": {
+      "marks": [
+        {
+          "chapterId": "pain",
+          "note": "",
+          "status": "none"
+        },
+        {
+          "chapterId": "steps",
+          "note": "",
+          "status": "none"
+        },
+        {
+          "chapterId": "voice",
+          "note": "",
+          "status": "none"
+        },
+        {
+          "chapterId": "cost-privacy",
+          "note": "",
+          "status": "none"
+        },
+        {
+          "chapterId": "pitfalls",
+          "note": "",
+          "status": "none"
+        },
+        {
+          "chapterId": "reminder",
+          "note": "",
+          "status": "none"
+        }
+      ]
+    }
+  }
+}
