@@ -1,47 +1,12 @@
 {
   "slug": "muse-ji-neng-yu-xiang-mu-guan-li-qi",
+  "name": "Muse 技能与项目管理器",
   "exported_at": "2026-12-15",
   "actions": {
     "listitems": {
-      "scanDate": "2026-12-15",
-      "sourceUrl": "https://x.com/dldx028/status/2132422849344499922?a=E4Se7rzfCwpAQJpxSCg&s=46",
       "items_count": 32,
-      "user_state": "全部未星标、备注为空（现读核对）",
-      "item_keys": [
-        "skill-x-post-fetch",
-        "skill-scrapling-official",
-        "skill-login-gated",
-        "skill-pre-ship",
-        "skill-geo-sleuth",
-        "proj-scrapling",
-        "proj-firecrawl",
-        "proj-x-thread",
-        "proj-mcp-reddit",
-        "proj-geo-sleuth",
-        "proj-muse-tan-src",
-        "proj-backups",
-        "proj-x-reads",
-        "proj-imagine-media",
-        "proj-research-old",
-        "proj-voice",
-        "cron-choujiang-0800",
-        "cron-choujiang-1400",
-        "cron-choujiang-2000",
-        "cron-choujiang-report",
-        "cron-baidu-offline",
-        "cron-forum-refresh",
-        "cron-usage-refresh",
-        "cron-scrapling-patrol",
-        "rule-memory",
-        "rule-agents",
-        "rule-soul",
-        "rule-user",
-        "rule-identity",
-        "rule-tools",
-        "rule-heartbeat",
-        "rule-proactive"
-      ],
-      "note": "盘点条目正文写死在页面代码里，这里只存用户状态与条目清单"
+      "scanDate": "2026-12-15",
+      "note": "32 项盘点（5 技能/11 项目/8 定时任务/8 规则文件），全部未星标、备注为空，现读核对；条目正文写死在页面，完整清单见空间"
     }
   }
 }

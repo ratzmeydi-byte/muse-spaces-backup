@@ -1,5 +1,6 @@
 {
   "slug": "reverse-skill-ni-xiang-ji-neng-lu-you-bao",
+  "name": "reverse-skill 逆向技能路由包",
   "exported_at": "2026-12-15",
   "actions": {
     "getstate": {

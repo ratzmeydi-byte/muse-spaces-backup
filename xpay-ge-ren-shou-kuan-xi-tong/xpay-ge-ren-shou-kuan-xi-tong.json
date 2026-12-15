@@ -1,5 +1,6 @@
 {
   "slug": "xpay-ge-ren-shou-kuan-xi-tong",
+  "name": "XPay 个人收款系统",
   "exported_at": "2026-12-15",
   "actions": {
     "getstate": {

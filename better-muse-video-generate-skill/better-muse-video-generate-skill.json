@@ -1,5 +1,6 @@
 {
   "slug": "better-muse-video-generate-skill",
+  "name": "Better-Muse-Video-Generate-Skill",
   "exported_at": "2026-12-15",
   "actions": {
     "getmarks": {

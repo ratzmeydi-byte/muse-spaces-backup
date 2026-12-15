@@ -1,5 +1,6 @@
 {
   "slug": "quan-wang-lun-tan-qing-bao-mian-ban",
+  "name": "全网论坛情报面板",
   "exported_at": "2026-12-15",
   "actions": {
     "getboard": {

@@ -1,5 +1,6 @@
 {
   "slug": "deep-eye-ai-lou-dong-sao-miao",
+  "name": "Deep Eye AI 漏洞扫描",
   "exported_at": "2026-12-15",
   "actions": {
     "getstate": {

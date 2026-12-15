@@ -1,5 +1,6 @@
 {
   "slug": "alist-lou-dong-jian-cha",
+  "name": "AList 漏洞检查",
   "exported_at": "2026-12-15",
   "actions": {
     "getstate": {

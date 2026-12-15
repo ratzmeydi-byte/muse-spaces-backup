@@ -1,5 +1,6 @@
 {
   "slug": "agent-wu-ceng-ji-shu-zhan",
+  "name": "Agent 五层技术栈",
   "exported_at": "2026-12-15",
   "actions": {
     "getprogress": {

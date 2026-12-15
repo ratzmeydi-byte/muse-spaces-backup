@@ -1,5 +1,6 @@
 {
   "slug": "agency-agents-zhuan-jia-jiao-se-ku",
+  "name": "agency-agents 专家角色库",
   "exported_at": "2026-12-15",
   "actions": {
     "getprefs": {

@@ -1,5 +1,6 @@
 {
   "slug": "wei-xin-xiao-you-xi-di-yi-ban-bi-zuo-qing-dan",
+  "name": "微信小游戏第一版必做清单",
   "exported_at": "2026-12-15",
   "actions": {
     "listchecklist": {
@@ -319,8 +320,7 @@
           "id": 35,
           "title": "重要改动要在游戏里提示玩家重启更新"
         }
-      ],
-      "notes": []
+      ]
     },
     "listnotes": {
       "notes": []
