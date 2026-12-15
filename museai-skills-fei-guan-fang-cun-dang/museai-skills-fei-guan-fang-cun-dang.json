@@ -1,6 +1,4 @@
 {
-  "slug": "museai-skills-fei-guan-fang-cun-dang",
-  "exported_at": "2026-12-15",
   "actions": {
     "getcatalog": {
       "aliases": [
@@ -710,5 +708,8 @@
         }
       ]
     }
-  }
+  },
+  "exported_at": "2026-12-16",
+  "name": "MuseAI-Skills 非官方存档",
+  "slug": "museai-skills-fei-guan-fang-cun-dang"
 }

@@ -1,7 +1,4 @@
 {
-  "slug": "ipv64-mian-fei-yu-ming",
-  "name": "IPv64 免费域名",
-  "exported_at": "2026-12-15",
   "actions": {
     "getstate": {
       "account": {
@@ -45,5 +42,8 @@
       ],
       "notes": []
     }
-  }
+  },
+  "exported_at": "2026-12-16",
+  "name": "IPv64 免费域名",
+  "slug": "ipv64-mian-fei-yu-ming"
 }

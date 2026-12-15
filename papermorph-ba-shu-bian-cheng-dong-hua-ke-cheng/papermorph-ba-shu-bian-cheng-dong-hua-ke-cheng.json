@@ -1,11 +1,11 @@
 {
-  "slug": "papermorph-ba-shu-bian-cheng-dong-hua-ke-cheng",
-  "name": "Papermorph 把书变成动画课程",
-  "exported_at": "2026-12-15",
   "actions": {
     "getprogress": {
       "doneSteps": [],
       "note": ""
     }
-  }
+  },
+  "exported_at": "2026-12-16",
+  "name": "Papermorph 把书变成动画课程",
+  "slug": "papermorph-ba-shu-bian-cheng-dong-hua-ke-cheng"
 }

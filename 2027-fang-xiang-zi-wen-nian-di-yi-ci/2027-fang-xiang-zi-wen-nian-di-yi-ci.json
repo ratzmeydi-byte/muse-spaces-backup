@@ -1,0 +1,23 @@
+{
+  "actions": {
+    "getanswers": {
+      "answers": {
+        "abilityProof": "",
+        "abilitySkills": "",
+        "candidates": "",
+        "chosen": "",
+        "firstStep": "",
+        "resourceAccounts": "",
+        "resourceMoney": "",
+        "resourcePeople": "",
+        "resourceTime": "",
+        "statusIncome": "",
+        "statusPain": ""
+      },
+      "updatedAt": null
+    }
+  },
+  "exported_at": "2026-12-16",
+  "name": "2027 方向自问 · 年底一次",
+  "slug": "2027-fang-xiang-zi-wen-nian-di-yi-ci"
+}

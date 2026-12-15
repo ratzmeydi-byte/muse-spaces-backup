@@ -1,12 +1,12 @@
 {
-  "slug": "100-ge-mian-fei-muse-skill-ba-xi-zuo-zhe-shi-ce",
-  "name": "100 个免费 Muse Skill · 巴西作者实测",
-  "exported_at": "2026-12-15",
   "actions": {
     "getstate": {
       "checks": [],
       "pageNote": "",
       "stepNotes": []
     }
-  }
+  },
+  "exported_at": "2026-12-16",
+  "name": "100 个免费 Muse Skill · 巴西作者实测",
+  "slug": "100-ge-mian-fei-muse-skill-ba-xi-zuo-zhe-shi-ce"
 }

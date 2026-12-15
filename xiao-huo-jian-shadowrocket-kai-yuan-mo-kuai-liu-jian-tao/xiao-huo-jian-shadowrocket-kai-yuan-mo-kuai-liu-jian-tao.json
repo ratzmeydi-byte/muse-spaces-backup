@@ -1,10 +1,10 @@
 {
-  "slug": "xiao-huo-jian-shadowrocket-kai-yuan-mo-kuai-liu-jian-tao",
-  "name": "小火箭 Shadowrocket 开源模块六件套",
-  "exported_at": "2026-12-15",
   "actions": {
     "getmarks": {
       "marks": []
     }
-  }
+  },
+  "exported_at": "2026-12-16",
+  "name": "小火箭 Shadowrocket 开源模块六件套",
+  "slug": "xiao-huo-jian-shadowrocket-kai-yuan-mo-kuai-liu-jian-tao"
 }

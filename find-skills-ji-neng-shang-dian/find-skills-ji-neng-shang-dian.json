@@ -1,7 +1,4 @@
 {
-  "slug": "find-skills-ji-neng-shang-dian",
-  "name": "find-skills 技能商店",
-  "exported_at": "2026-12-15",
   "actions": {
     "getstate": {
       "checks": {
@@ -11,5 +8,8 @@
       },
       "note": ""
     }
-  }
+  },
+  "exported_at": "2026-12-16",
+  "name": "find-skills 技能商店",
+  "slug": "find-skills-ji-neng-shang-dian"
 }

@@ -1,8 +1,14 @@
 {
-  "slug": "scrapling-an-zhuang-dang-an",
-  "name": "Scrapling 安装档案",
-  "exported_at": "2026-12-15",
   "actions": {
+    "listjobs": {
+      "jobs": []
+    },
+    "listmonitorchecks": {
+      "checks": []
+    },
+    "listmonitors": {
+      "monitors": []
+    },
     "listrecords": {
       "records": [
         {
@@ -27,15 +33,9 @@
           "url": "https://www.producthunt.com"
         }
       ]
-    },
-    "listjobs": {
-      "jobs": []
-    },
-    "listmonitors": {
-      "monitors": []
-    },
-    "listmonitorchecks": {
-      "checks": []
     }
-  }
+  },
+  "exported_at": "2026-12-16",
+  "name": "Scrapling 安装档案",
+  "slug": "scrapling-an-zhuang-dang-an"
 }

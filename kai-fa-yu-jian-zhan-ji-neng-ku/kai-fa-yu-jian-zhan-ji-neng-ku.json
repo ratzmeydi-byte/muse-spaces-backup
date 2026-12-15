@@ -1,7 +1,4 @@
 {
-  "slug": "kai-fa-yu-jian-zhan-ji-neng-ku",
-  "name": "Muse 技能库 · 300 条",
-  "exported_at": "2026-12-15",
   "actions": {
     "listskills": {
       "categories": [
@@ -5184,5 +5181,8 @@
         }
       ]
     }
-  }
+  },
+  "exported_at": "2026-12-16",
+  "name": "Muse 技能库 · 300 条",
+  "slug": "kai-fa-yu-jian-zhan-ji-neng-ku"
 }

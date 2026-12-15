@@ -1,11 +1,11 @@
 {
-  "slug": "ai-shi-pin-zhi-zuo-liu-shui-xian-9-ge-xiang-mu",
-  "name": "AI 视频制作流水线 · 9 个项目",
-  "exported_at": "2026-12-15",
   "actions": {
     "getstate": {
       "checklist": [],
       "projects": []
     }
-  }
+  },
+  "exported_at": "2026-12-16",
+  "name": "AI 视频制作流水线 · 9 个项目",
+  "slug": "ai-shi-pin-zhi-zuo-liu-shui-xian-9-ge-xiang-mu"
 }

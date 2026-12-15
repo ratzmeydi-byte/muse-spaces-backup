@@ -1,7 +1,4 @@
 {
-  "slug": "quan-wang-lun-tan-qing-bao-mian-ban",
-  "name": "全网论坛情报面板",
-  "exported_at": "2026-12-15",
   "actions": {
     "getboard": {
       "checklist": [
@@ -4929,7 +4926,10 @@
           "url": "https://lowendtalk.com/discussion/222883/deluxhost-net-pre-black-friday-x-series-back-from-6-yr-storage-vps-storage-boxes-nl"
         }
       ],
-      "today": "2026-12-15"
+      "today": "2026-12-16"
     }
-  }
+  },
+  "exported_at": "2026-12-16",
+  "name": "全网论坛情报面板",
+  "slug": "quan-wang-lun-tan-qing-bao-mian-ban"
 }

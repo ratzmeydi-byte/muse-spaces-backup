@@ -1,10 +1,10 @@
 {
-  "slug": "sideinstaller-iphone-zhuang-ipa-gong-ju",
-  "name": "SideInstaller iPhone 装 IPA 工具",
-  "exported_at": "2026-12-15",
   "actions": {
     "getmarks": {
       "marks": []
     }
-  }
+  },
+  "exported_at": "2026-12-16",
+  "name": "SideInstaller iPhone 装 IPA 工具",
+  "slug": "sideinstaller-iphone-zhuang-ipa-gong-ju"
 }

@@ -1,10 +1,10 @@
 {
-  "slug": "bie-zai-xue-ji-neng-qu-zao-dong-xi-dan-koe",
-  "name": "别再学技能，去造东西 · Dan Koe",
-  "exported_at": "2026-12-15",
   "actions": {
     "getmarks": {
       "marks": []
     }
-  }
+  },
+  "exported_at": "2026-12-16",
+  "name": "别再学技能，去造东西 · Dan Koe",
+  "slug": "bie-zai-xue-ji-neng-qu-zao-dong-xi-dan-koe"
 }

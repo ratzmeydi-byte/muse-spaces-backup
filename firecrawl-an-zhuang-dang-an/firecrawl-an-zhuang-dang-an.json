@@ -1,8 +1,8 @@
 {
-  "slug": "firecrawl-an-zhuang-dang-an",
-  "name": "Firecrawl 安装档案",
-  "exported_at": "2026-12-15",
   "actions": {
+    "listjobs": {
+      "jobs": []
+    },
     "listrecords": {
       "records": [
         {
@@ -38,9 +38,9 @@
           "target": "https://example.com"
         }
       ]
-    },
-    "listjobs": {
-      "jobs": []
     }
-  }
+  },
+  "exported_at": "2026-12-16",
+  "name": "Firecrawl 安装档案",
+  "slug": "firecrawl-an-zhuang-dang-an"
 }

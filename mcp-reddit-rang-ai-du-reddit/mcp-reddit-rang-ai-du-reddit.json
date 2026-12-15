@@ -1,12 +1,12 @@
 {
-  "slug": "mcp-reddit-rang-ai-du-reddit",
-  "name": "mcp-reddit：让 AI 读 Reddit",
-  "exported_at": "2026-12-15",
   "actions": {
     "getstate": {
       "note": "",
       "status": "none",
       "updated_at": null
     }
-  }
+  },
+  "exported_at": "2026-12-16",
+  "name": "mcp-reddit：让 AI 读 Reddit",
+  "slug": "mcp-reddit-rang-ai-du-reddit"
 }

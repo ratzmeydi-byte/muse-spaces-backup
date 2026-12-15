@@ -1,10 +1,10 @@
 {
-  "slug": "otero-college-edu-you-xiang-shen-qing-jiao-cheng",
-  "name": "Otero College edu 邮箱申请教程",
-  "exported_at": "2026-12-15",
   "actions": {
     "getprogress": {
       "progress": []
     }
-  }
+  },
+  "exported_at": "2026-12-16",
+  "name": "Otero College edu 邮箱申请教程",
+  "slug": "otero-college-edu-you-xiang-shen-qing-jiao-cheng"
 }

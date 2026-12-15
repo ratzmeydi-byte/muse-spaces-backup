@@ -1,7 +1,4 @@
 {
-  "slug": "kua-jing-dian-shang-kai-yuan-gong-ju-qing-dan",
-  "name": "跨境电商 + 出海搞钱总表",
-  "exported_at": "2026-12-15",
   "actions": {
     "getmynote": {
       "text": ""
@@ -26,5 +23,8 @@
     "listmarks": {
       "marks": []
     }
-  }
+  },
+  "exported_at": "2026-12-16",
+  "name": "跨境电商 + 出海搞钱总表",
+  "slug": "kua-jing-dian-shang-kai-yuan-gong-ju-qing-dan"
 }

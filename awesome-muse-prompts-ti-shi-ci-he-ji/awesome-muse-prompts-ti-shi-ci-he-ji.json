@@ -1,10 +1,10 @@
 {
-  "slug": "awesome-muse-prompts-ti-shi-ci-he-ji",
-  "name": "awesome-muse-prompts 提示词合集",
-  "exported_at": "2026-12-15",
   "actions": {
     "getmarks": {
       "marks": []
     }
-  }
+  },
+  "exported_at": "2026-12-16",
+  "name": "awesome-muse-prompts 提示词合集",
+  "slug": "awesome-muse-prompts-ti-shi-ci-he-ji"
 }

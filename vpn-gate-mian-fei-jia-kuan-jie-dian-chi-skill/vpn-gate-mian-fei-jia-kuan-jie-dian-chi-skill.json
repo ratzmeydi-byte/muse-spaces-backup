@@ -1,10 +1,10 @@
 {
-  "slug": "vpn-gate-mian-fei-jia-kuan-jie-dian-chi-skill",
-  "name": "VPN Gate 免费家宽节点池 Skill",
-  "exported_at": "2026-12-15",
   "actions": {
     "getmarks": {
       "marks": []
     }
-  }
+  },
+  "exported_at": "2026-12-16",
+  "name": "VPN Gate 免费家宽节点池 Skill",
+  "slug": "vpn-gate-mian-fei-jia-kuan-jie-dian-chi-skill"
 }

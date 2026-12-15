@@ -1,11 +1,11 @@
 {
-  "slug": "zheng-liu-zhen-ren-skill-qing-dan",
-  "name": "蒸馏真人 Skill 清单",
-  "exported_at": "2026-12-15",
   "actions": {
     "getstate": {
       "marks": [],
       "notes": []
     }
-  }
+  },
+  "exported_at": "2026-12-16",
+  "name": "蒸馏真人 Skill 清单",
+  "slug": "zheng-liu-zhen-ren-skill-qing-dan"
 }

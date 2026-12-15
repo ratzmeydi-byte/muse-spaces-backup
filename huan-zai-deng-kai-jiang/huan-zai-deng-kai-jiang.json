@@ -1,6 +1,4 @@
 {
-  "slug": "huan-zai-deng-kai-jiang",
-  "exported_at": "2026-12-15",
   "actions": {
     "listdraws": {
       "draws": [
@@ -426,5 +424,8 @@
         }
       ]
     }
-  }
+  },
+  "exported_at": "2026-12-16",
+  "name": "还在等开奖",
+  "slug": "huan-zai-deng-kai-jiang"
 }

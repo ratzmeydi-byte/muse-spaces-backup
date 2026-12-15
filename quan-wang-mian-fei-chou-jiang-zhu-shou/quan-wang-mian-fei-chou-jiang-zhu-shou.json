@@ -1,7 +1,4 @@
 {
-  "slug": "quan-wang-mian-fei-chou-jiang-zhu-shou",
-  "name": "全网免费抽奖助手",
-  "exported_at": "2026-12-15",
   "actions": {
     "listactivities": {
       "activities": [
@@ -578,7 +575,7 @@
           "prizeCount": 14,
           "prizeValue": null,
           "sourceLink": "https://global.redmagic.gg/pages/redmagic-2026-pmgc",
-          "status": "pending",
+          "status": "expired",
           "title": "REDMAGIC × PUBG MOBILE全球总决赛抽奖：12 Pro手机"
         },
         {
@@ -794,7 +791,7 @@
           "prizeCount": 10,
           "prizeValue": null,
           "sourceLink": "https://gleamfinder.com/giveaway/DLjAU/world-december-event-part",
-          "status": "pending",
+          "status": "expired",
           "title": "Sigma Drop 十二月活动 Part 2：200美元礼品卡抽奖"
         },
         {
@@ -2918,7 +2915,7 @@
           "prizeCount": 2,
           "prizeValue": null,
           "sourceLink": "https://gleam.io/ynErh/merry-money-giveaway",
-          "status": "pending",
+          "status": "expired",
           "title": "Merry Money Giveaway：250美元Visa礼品卡（今晚美东截止）"
         },
         {
@@ -2936,7 +2933,7 @@
           "prizeCount": 19,
           "prizeValue": null,
           "sourceLink": "https://sina.cn/news/detail/5369518433239198.html",
-          "status": "pending",
+          "status": "expired",
           "title": "茉莉奶白×RIIZE「藏冬心愿礼」转发+关注抽奖（明天截止）"
         },
         {
@@ -3010,8 +3007,119 @@
           "sourceLink": "https://lottoexpert.net/index.php?option=com_leyearend&view=rules",
           "status": "pending",
           "title": "LottoExpert 年末抽奖：AI Insights年费会员"
+        },
+        {
+          "claimedValue": null,
+          "deadlineAt": "2026-12-25T15:59:00.000Z",
+          "discoveredOn": "2026-12-15",
+          "drawAt": null,
+          "howTo": "进官方活动平台，每天刮开当天格子，按页面完成登记确认参加",
+          "id": 169,
+          "link": "https://a.cstmapp.com/p/3055123",
+          "note": "官网写完全免费、活动到12月25日，每天新格子可重复参加；奖品2027年使用，机票等是否包含以活动条款为准，参加前在平台内看清",
+          "organizer": "RIU Hotels & Resorts",
+          "platform": "品牌官网",
+          "prize": "RIU全包度假村/Riu Plaza城市酒店住宿、Renova Spa体验、Scuba Caribe冒险体验等（每天解锁不同奖）",
+          "prizeCount": null,
+          "prizeValue": null,
+          "sourceLink": "https://www.riu.com/blog/en/12-days-of-riu-magic-take-part-in-our-2026-advent-calendar-and-win-trips-for-2027/",
+          "status": "pending",
+          "title": "RIU 酒店圣诞日历抽奖：2027年免费住宿/体验"
+        },
+        {
+          "claimedValue": null,
+          "deadlineAt": "2026-12-15T15:59:00.000Z",
+          "discoveredOn": "2026-12-15",
+          "drawAt": null,
+          "howTo": "免费注册Moonsift，建一个标题含Christmas的心愿单并加至少4件商品即自动入围；分享给2人或Instagram标记朋友可多一次机会",
+          "id": 170,
+          "link": "https://www.moonsift.com/christmas-wishlist/competition",
+          "note": "全球可参加（法律允许地区），不用购买；官网写12月15日午夜截止、未标时区，按北京时间今天23:59记，越早越好；中奖后7天内邮件联系",
+          "organizer": "Moonsift",
+          "platform": "品牌官网",
+          "prize": "US$500（银行转账/数字支付/礼品卡，1名）",
+          "prizeCount": 1,
+          "prizeValue": null,
+          "sourceLink": "https://www.moonsift.com/christmas-wishlist/competition/official-terms",
+          "status": "pending",
+          "title": "Moonsift 圣诞心愿单抽奖：500美元（今天截止）"
+        },
+        {
+          "claimedValue": null,
+          "deadlineAt": "2026-12-19T07:59:00.000Z",
+          "discoveredOn": "2026-12-15",
+          "drawAt": "2026-12-18T00:00:00.000Z",
+          "howTo": "在官网新订阅邮件（或短信）得1次机会，也可写网站评价；每人最多5次，不用购买",
+          "id": 171,
+          "link": "https://shopnaiia.com/pages/holiday-giveaway-rules-2026",
+          "note": "全球18岁以上可参加（法律允许地区）；截止12月18日23:59太平洋时间=北京时间12月19日15:59；礼品卡只能在NAiiA官网用，中奖邮件通知、7天内回复",
+          "organizer": "NAiiA Corp",
+          "platform": "品牌官网",
+          "prize": "400美元NAiiA礼品卡×2（无过期日）",
+          "prizeCount": 2,
+          "prizeValue": null,
+          "sourceLink": "https://shopnaiia.com/pages/holiday-giveaway-rules-2026",
+          "status": "pending",
+          "title": "NAiiA 节日抽奖：400美元珠宝礼品卡×2"
+        },
+        {
+          "claimedValue": null,
+          "deadlineAt": "2026-12-22T23:59:00.000Z",
+          "discoveredOn": "2026-12-15",
+          "drawAt": null,
+          "howTo": "在活动页填表写下3个想要的Orange产品愿望，并完成邮件验证确认报名",
+          "id": 172,
+          "link": "https://news.mail.armarketing.co.uk/82072C709FC8981F71424C6D48EBC773FDFBA09856D56FFE22A53D2BB86A250F/26D9C0F875072019D619477FDC60098C/LE35",
+          "note": "全球免费参加，18岁以上；运费和关税官方承担；12月12-23日每天公布中奖者，报名截止12月22日（官网未标具体时分）",
+          "organizer": "Orange Amps",
+          "platform": "品牌官网",
+          "prize": "150+份Orange产品（音箱头/箱体/耳机/周边等，总值超3万美元，含Tiny Terror 20周年+箱体大奖）",
+          "prizeCount": 150,
+          "prizeValue": null,
+          "sourceLink": "https://www.mia.org.uk/2026/12/orange-amps-wish-granted-christmas-giveaway-returns/",
+          "status": "pending",
+          "title": "Orange Amps Wish Granted 圣诞抽奖：150+份音箱/周边"
+        },
+        {
+          "claimedValue": null,
+          "deadlineAt": "2027-01-01T05:59:00.000Z",
+          "discoveredOn": "2026-12-15",
+          "drawAt": "2027-01-02T18:00:00.000Z",
+          "howTo": "在活动页用邮箱免费报名（需邮箱验证码确认），不用购买，订阅newsletter是可选项不勾也行",
+          "id": 173,
+          "link": "https://runtimewire.com/giveaway/",
+          "note": "全球18岁以上可参加，官网明说中国不是一刀切排除地区；中奖前会核资格和寄送合规；推荐朋友可加机会（上限25），不推荐也能参加；不是Flipper Devices主办",
+          "organizer": "RuntimeWire",
+          "platform": "品牌官网",
+          "prize": "Flipper BUSY Bar 可编程LED桌面显示屏×1（官方估值US$199）",
+          "prizeCount": 1,
+          "prizeValue": null,
+          "sourceLink": "https://runtimewire.com/giveaway/",
+          "status": "pending",
+          "title": "RuntimeWire 12月读者抽奖：Flipper BUSY Bar×1"
+        },
+        {
+          "claimedValue": null,
+          "deadlineAt": "2026-12-31T23:59:00.000Z",
+          "discoveredOn": "2026-12-15",
+          "drawAt": null,
+          "howTo": "在官网表单填邮箱即报名，每人每月1次；不用做任务、不用装App、不用购买",
+          "id": 174,
+          "link": "https://nscodes.tappalm.com/giveaway-rules/",
+          "note": "全球18岁以上；每月一期，12月这期12月31日23:59 UTC截止，结束后7天内抽3名、邮件通知，须7天内回复；注意：填的邮箱会被用来发它家的游戏资讯和优惠邮件（可退订）；主办方是小站，信誉自判",
+          "organizer": "Tappalm Codes",
+          "platform": "品牌官网",
+          "prize": "US$25数字礼品卡×3（中奖后从主办方能在你所在国家交付的品牌里选，如Steam、PlayStation、Xbox等）",
+          "prizeCount": 3,
+          "prizeValue": null,
+          "sourceLink": "https://nscodes.tappalm.com/giveaway-rules/",
+          "status": "pending",
+          "title": "Tappalm Codes 每月抽奖：25美元数字礼品卡×3"
         }
       ]
     }
-  }
+  },
+  "exported_at": "2026-12-16",
+  "name": "全网免费抽奖助手",
+  "slug": "quan-wang-mian-fei-chou-jiang-zhu-shou"
 }

@@ -1,10 +1,10 @@
 {
-  "slug": "muse-wai-gua-skill-qing-dan",
-  "name": "Muse 外挂 Skill 清单",
-  "exported_at": "2026-12-15",
   "actions": {
     "getskillstates": {
       "states": []
     }
-  }
+  },
+  "exported_at": "2026-12-16",
+  "name": "Muse 外挂 Skill 清单",
+  "slug": "muse-wai-gua-skill-qing-dan"
 }

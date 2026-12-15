@@ -1,11 +1,11 @@
 {
-  "slug": "shadowrocket-mo-kuai-he-ji",
-  "name": "Shadowrocket 模块合集",
-  "exported_at": "2026-12-15",
   "actions": {
     "getstate": {
       "installedSlug": null,
       "notes": {}
     }
-  }
+  },
+  "exported_at": "2026-12-16",
+  "name": "Shadowrocket 模块合集",
+  "slug": "shadowrocket-mo-kuai-he-ji"
 }

@@ -1,7 +1,4 @@
 {
-  "slug": "muse-bi-zhen-shi-pin-ti-shi-ci-chai-jie",
-  "name": "Muse 逼真视频提示词拆解",
-  "exported_at": "2026-12-15",
   "actions": {
     "getchecklist": {
       "items": []
@@ -9,5 +6,8 @@
     "listrecords": {
       "records": []
     }
-  }
+  },
+  "exported_at": "2026-12-16",
+  "name": "Muse 逼真视频提示词拆解",
+  "slug": "muse-bi-zhen-shi-pin-ti-shi-ci-chai-jie"
 }

@@ -1,169 +1,10 @@
 {
-  "slug": "xian-yu-zhi-neng-jian-kong-xi-tong",
-  "name": "闲鱼智能监控系统",
-  "exported_at": "2026-12-15",
   "actions": {
     "getsettings": {
       "settings": {}
     },
     "listaccounts": {
       "accounts": []
-    },
-    "listtasks": {
-      "tasks": [
-        {
-          "accountId": null,
-          "aiPrompt": "",
-          "city": "",
-          "createdAt": "2026-11-23T21:31:25.182Z",
-          "cronExpr": "",
-          "decisionMode": "keyword",
-          "detail": "锅",
-          "district": "",
-          "enabled": 0,
-          "freeShipping": 0,
-          "id": 2,
-          "keyword": "大同",
-          "lastCheckedAt": "2026-11-23T22:33:28.702Z",
-          "lastCheckedCount": 25,
-          "lastMatchedCount": 7,
-          "maxPrice": 1000,
-          "minPrice": 300,
-          "name": "大同电锅",
-          "province": "",
-          "publishRange": "",
-          "status": "paused",
-          "taskKind": "snapshot",
-          "updatedAt": "2026-11-23T22:39:50.155Z"
-        },
-        {
-          "accountId": null,
-          "aiPrompt": "",
-          "city": "",
-          "createdAt": "2026-11-23T21:05:27.713Z",
-          "cronExpr": "*/30 * * * *",
-          "decisionMode": "ai",
-          "detail": "",
-          "district": "",
-          "enabled": 1,
-          "freeShipping": 0,
-          "id": 1,
-          "keyword": "大同电锅",
-          "lastCheckedAt": null,
-          "lastCheckedCount": null,
-          "lastMatchedCount": null,
-          "maxPrice": 1000,
-          "minPrice": 300,
-          "name": "大同电锅",
-          "province": "",
-          "publishRange": "",
-          "status": "idle",
-          "taskKind": "monitor",
-          "updatedAt": "2026-11-23T22:09:18.643Z"
-        }
-      ]
-    },
-    "listresults": {
-      "results": [
-        {
-          "aiReason": "标题有锅字、价格在区间内、大同/TATUNG、个人闲置；4L台湾原装，实拍图",
-          "aiRecommend": 1,
-          "aiScore": 85,
-          "discoveredAt": "2026-11-23T22:33:28.888Z",
-          "id": 7,
-          "link": "https://www.goofish.com/item?id=1094381343337&categoryId=126854873",
-          "location": "广东汕头",
-          "price": 668,
-          "seller": "个人闲置",
-          "status": "new",
-          "taskId": 2,
-          "title": "台湾大同电锅（大同电锅4L台湾原装，实拍如图）"
-        },
-        {
-          "aiReason": "标题有锅字、价格在区间内、大同/TATUNG、个人闲置；4L橙色款，锅盖有使用痕迹和划痕，结构完好通电可用",
-          "aiRecommend": 1,
-          "aiScore": 75,
-          "discoveredAt": "2026-11-23T22:33:28.796Z",
-          "id": 6,
-          "link": "https://www.goofish.com/item?id=1085140420297&categoryId=126854873",
-          "location": "四川成都",
-          "price": 600,
-          "seller": "个人闲置",
-          "status": "new",
-          "taskId": 2,
-          "title": "大同电锅4L橙色款"
-        },
-        {
-          "aiReason": "标题有锅字、价格在区间内、大同/TATUNG、个人闲置；4L全新未使用，但价格接近上限",
-          "aiRecommend": 1,
-          "aiScore": 80,
-          "discoveredAt": "2026-11-23T22:33:28.770Z",
-          "id": 5,
-          "link": "https://www.goofish.com/item?id=1091744242450&categoryId=126854873",
-          "location": "浙江杭州",
-          "price": 880,
-          "seller": "个人闲置",
-          "status": "new",
-          "taskId": 2,
-          "title": "全新大同电锅（台湾大同电锅4L全新未使用不议价）"
-        },
-        {
-          "aiReason": "标题有锅字、价格在区间内、大同/TATUNG、个人闲置；4L全新，型号TAC-06L-DRU，适合4-6人",
-          "aiRecommend": 1,
-          "aiScore": 80,
-          "discoveredAt": "2026-11-23T22:33:28.741Z",
-          "id": 4,
-          "link": "https://www.goofish.com/item?id=1056169267499&categoryId=126854873",
-          "location": "台湾台北",
-          "price": 700,
-          "seller": "个人闲置",
-          "status": "new",
-          "taskId": 2,
-          "title": "全新！台湾产大同电锅，颜色橙红，4L容量适合4-6人"
-        },
-        {
-          "aiReason": "标题有锅字、价格在区间内、大同/TATUNG、个人闲置、全新；注意是台积电联名内部员工预购，10月才发货，台湾110V规格，拍前要先沟通",
-          "aiRecommend": 1,
-          "aiScore": 70,
-          "discoveredAt": "2026-11-23T22:33:28.673Z",
-          "id": 3,
-          "link": "https://www.goofish.com/item?id=1050018315296&categoryId=126854873",
-          "location": "台湾台北",
-          "price": 950,
-          "seller": "个人闲置",
-          "status": "new",
-          "taskId": 2,
-          "title": "台积电TSMC联名大同电锅，11人份不锈钢"
-        },
-        {
-          "aiReason": "标题有锅字、300-1000元内、大同/TATUNG、个人闲置；5升容量，轻微使用痕迹，价格便宜",
-          "aiRecommend": 1,
-          "aiScore": 85,
-          "discoveredAt": "2026-11-23T22:33:28.643Z",
-          "id": 2,
-          "link": "https://www.goofish.com/item?id=1085181072991&categoryId=126854873",
-          "location": "广东汕头",
-          "price": 450,
-          "seller": "个人闲置",
-          "status": "new",
-          "taskId": 2,
-          "title": "台湾大同电锅电饭锅电饭煲tac-10Q，220v5升容量 内锅外锅不锈钢"
-        },
-        {
-          "aiReason": "标题有锅字、价格在区间内、大同/TATUNG、个人闲置、全新；注意是台湾110V规格，内地用要配变压器",
-          "aiRecommend": 1,
-          "aiScore": 70,
-          "discoveredAt": "2026-11-23T22:33:28.583Z",
-          "id": 1,
-          "link": "https://www.goofish.com/item?id=1098210707917&categoryId=126854873",
-          "location": "台湾台中",
-          "price": 800,
-          "seller": "个人闲置",
-          "status": "new",
-          "taskId": 2,
-          "title": "台湾大同TATUNG电锅，6人份，110V电压"
-        }
-      ]
     },
     "listlogs": {
       "logs": [
@@ -308,6 +149,165 @@
           "taskId": 1
         }
       ]
+    },
+    "listresults": {
+      "results": [
+        {
+          "aiReason": "标题有锅字、价格在区间内、大同/TATUNG、个人闲置；4L台湾原装，实拍图",
+          "aiRecommend": 1,
+          "aiScore": 85,
+          "discoveredAt": "2026-11-23T22:33:28.888Z",
+          "id": 7,
+          "link": "https://www.goofish.com/item?id=1094381343337&categoryId=126854873",
+          "location": "广东汕头",
+          "price": 668,
+          "seller": "个人闲置",
+          "status": "new",
+          "taskId": 2,
+          "title": "台湾大同电锅（大同电锅4L台湾原装，实拍如图）"
+        },
+        {
+          "aiReason": "标题有锅字、价格在区间内、大同/TATUNG、个人闲置；4L橙色款，锅盖有使用痕迹和划痕，结构完好通电可用",
+          "aiRecommend": 1,
+          "aiScore": 75,
+          "discoveredAt": "2026-11-23T22:33:28.796Z",
+          "id": 6,
+          "link": "https://www.goofish.com/item?id=1085140420297&categoryId=126854873",
+          "location": "四川成都",
+          "price": 600,
+          "seller": "个人闲置",
+          "status": "new",
+          "taskId": 2,
+          "title": "大同电锅4L橙色款"
+        },
+        {
+          "aiReason": "标题有锅字、价格在区间内、大同/TATUNG、个人闲置；4L全新未使用，但价格接近上限",
+          "aiRecommend": 1,
+          "aiScore": 80,
+          "discoveredAt": "2026-11-23T22:33:28.770Z",
+          "id": 5,
+          "link": "https://www.goofish.com/item?id=1091744242450&categoryId=126854873",
+          "location": "浙江杭州",
+          "price": 880,
+          "seller": "个人闲置",
+          "status": "new",
+          "taskId": 2,
+          "title": "全新大同电锅（台湾大同电锅4L全新未使用不议价）"
+        },
+        {
+          "aiReason": "标题有锅字、价格在区间内、大同/TATUNG、个人闲置；4L全新，型号TAC-06L-DRU，适合4-6人",
+          "aiRecommend": 1,
+          "aiScore": 80,
+          "discoveredAt": "2026-11-23T22:33:28.741Z",
+          "id": 4,
+          "link": "https://www.goofish.com/item?id=1056169267499&categoryId=126854873",
+          "location": "台湾台北",
+          "price": 700,
+          "seller": "个人闲置",
+          "status": "new",
+          "taskId": 2,
+          "title": "全新！台湾产大同电锅，颜色橙红，4L容量适合4-6人"
+        },
+        {
+          "aiReason": "标题有锅字、价格在区间内、大同/TATUNG、个人闲置、全新；注意是台积电联名内部员工预购，10月才发货，台湾110V规格，拍前要先沟通",
+          "aiRecommend": 1,
+          "aiScore": 70,
+          "discoveredAt": "2026-11-23T22:33:28.673Z",
+          "id": 3,
+          "link": "https://www.goofish.com/item?id=1050018315296&categoryId=126854873",
+          "location": "台湾台北",
+          "price": 950,
+          "seller": "个人闲置",
+          "status": "new",
+          "taskId": 2,
+          "title": "台积电TSMC联名大同电锅，11人份不锈钢"
+        },
+        {
+          "aiReason": "标题有锅字、300-1000元内、大同/TATUNG、个人闲置；5升容量，轻微使用痕迹，价格便宜",
+          "aiRecommend": 1,
+          "aiScore": 85,
+          "discoveredAt": "2026-11-23T22:33:28.643Z",
+          "id": 2,
+          "link": "https://www.goofish.com/item?id=1085181072991&categoryId=126854873",
+          "location": "广东汕头",
+          "price": 450,
+          "seller": "个人闲置",
+          "status": "new",
+          "taskId": 2,
+          "title": "台湾大同电锅电饭锅电饭煲tac-10Q，220v5升容量 内锅外锅不锈钢"
+        },
+        {
+          "aiReason": "标题有锅字、价格在区间内、大同/TATUNG、个人闲置、全新；注意是台湾110V规格，内地用要配变压器",
+          "aiRecommend": 1,
+          "aiScore": 70,
+          "discoveredAt": "2026-11-23T22:33:28.583Z",
+          "id": 1,
+          "link": "https://www.goofish.com/item?id=1098210707917&categoryId=126854873",
+          "location": "台湾台中",
+          "price": 800,
+          "seller": "个人闲置",
+          "status": "new",
+          "taskId": 2,
+          "title": "台湾大同TATUNG电锅，6人份，110V电压"
+        }
+      ]
+    },
+    "listtasks": {
+      "tasks": [
+        {
+          "accountId": null,
+          "aiPrompt": "",
+          "city": "",
+          "createdAt": "2026-11-23T21:31:25.182Z",
+          "cronExpr": "",
+          "decisionMode": "keyword",
+          "detail": "锅",
+          "district": "",
+          "enabled": 0,
+          "freeShipping": 0,
+          "id": 2,
+          "keyword": "大同",
+          "lastCheckedAt": "2026-11-23T22:33:28.702Z",
+          "lastCheckedCount": 25,
+          "lastMatchedCount": 7,
+          "maxPrice": 1000,
+          "minPrice": 300,
+          "name": "大同电锅",
+          "province": "",
+          "publishRange": "",
+          "status": "paused",
+          "taskKind": "snapshot",
+          "updatedAt": "2026-11-23T22:39:50.155Z"
+        },
+        {
+          "accountId": null,
+          "aiPrompt": "",
+          "city": "",
+          "createdAt": "2026-11-23T21:05:27.713Z",
+          "cronExpr": "*/30 * * * *",
+          "decisionMode": "ai",
+          "detail": "",
+          "district": "",
+          "enabled": 1,
+          "freeShipping": 0,
+          "id": 1,
+          "keyword": "大同电锅",
+          "lastCheckedAt": null,
+          "lastCheckedCount": null,
+          "lastMatchedCount": null,
+          "maxPrice": 1000,
+          "minPrice": 300,
+          "name": "大同电锅",
+          "province": "",
+          "publishRange": "",
+          "status": "idle",
+          "taskKind": "monitor",
+          "updatedAt": "2026-11-23T22:09:18.643Z"
+        }
+      ]
     }
-  }
+  },
+  "exported_at": "2026-12-16",
+  "name": "闲鱼智能监控系统",
+  "slug": "xian-yu-zhi-neng-jian-kong-xi-tong"
 }

@@ -1,10 +1,10 @@
 {
-  "slug": "muse-zuo-ai-ugc-shi-pin-quan-liu-cheng",
-  "name": "Muse 做 AI UGC 视频全流程",
-  "exported_at": "2026-12-15",
   "actions": {
     "getprogress": {
       "items": []
     }
-  }
+  },
+  "exported_at": "2026-12-16",
+  "name": "Muse 做 AI UGC 视频全流程",
+  "slug": "muse-zuo-ai-ugc-shi-pin-quan-liu-cheng"
 }

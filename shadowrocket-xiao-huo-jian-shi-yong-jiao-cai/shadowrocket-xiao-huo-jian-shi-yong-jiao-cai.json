@@ -1,0 +1,36 @@
+{
+  "actions": {
+    "getprogress": {
+      "items": [
+        {
+          "chapterId": "ch1",
+          "note": "",
+          "status": "none"
+        },
+        {
+          "chapterId": "ch2",
+          "note": "",
+          "status": "none"
+        },
+        {
+          "chapterId": "ch3",
+          "note": "",
+          "status": "none"
+        },
+        {
+          "chapterId": "ch4",
+          "note": "",
+          "status": "none"
+        },
+        {
+          "chapterId": "ch5",
+          "note": "",
+          "status": "none"
+        }
+      ]
+    }
+  },
+  "exported_at": "2026-12-16",
+  "name": "Shadowrocket 小火箭使用教材",
+  "slug": "shadowrocket-xiao-huo-jian-shi-yong-jiao-cai"
+}

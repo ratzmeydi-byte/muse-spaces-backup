@@ -1,7 +1,4 @@
 {
-  "slug": "rang-muse-quan-quan-yun-ying-wei-xin-shi-pin-hao",
-  "name": "让 Muse 全权运营微信视频号",
-  "exported_at": "2026-12-15",
   "actions": {
     "getchecklist": {
       "items": [
@@ -136,5 +133,8 @@
     "listnotes": {
       "notes": []
     }
-  }
+  },
+  "exported_at": "2026-12-16",
+  "name": "让 Muse 全权运营微信视频号",
+  "slug": "rang-muse-quan-quan-yun-ying-wei-xin-shi-pin-hao"
 }
