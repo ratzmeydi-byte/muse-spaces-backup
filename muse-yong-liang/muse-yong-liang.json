@@ -3,6 +3,12 @@
     "getdashboard": {
       "history": [
         {
+          "captured_at": "2026-12-16T00:43:03.292Z",
+          "id": 20,
+          "plan_status": "免费版，无订阅",
+          "usage_percent": 32
+        },
+        {
           "captured_at": "2026-12-15T00:43:15.833Z",
           "id": 19,
           "plan_status": "免费版，无订阅",
@@ -118,22 +124,22 @@
         }
       ],
       "refresh": {
-        "last_completed_at": "2026-12-15T00:43:15.833Z",
-        "last_requested_at": "2026-12-15T00:42:49.692Z"
+        "last_completed_at": "2026-12-16T00:43:03.292Z",
+        "last_requested_at": "2026-12-16T00:42:49.744Z"
       },
       "snapshot": {
-        "captured_at": "2026-12-15T00:43:15.833Z",
-        "id": 19,
+        "captured_at": "2026-12-16T00:43:03.292Z",
+        "id": 20,
         "plan_status": "免费版，无订阅",
         "reset_label": "Dec 21 at 7:59 PM CST",
         "tiers": "Power JPY 3499/月，Maximum JPY 16990/月",
-        "usage_percent": 8
+        "usage_percent": 32
       },
       "tasks": [
         {
           "cadence": "每天 00:00",
           "enabled": true,
-          "id": 574,
+          "id": 608,
           "is_system": true,
           "kind": "cron",
           "name": "feed-pulse-00"
@@ -141,7 +147,7 @@
         {
           "cadence": "每天 01:00",
           "enabled": true,
-          "id": 575,
+          "id": 609,
           "is_system": true,
           "kind": "cron",
           "name": "feed-pulse-01"
@@ -149,7 +155,7 @@
         {
           "cadence": "每天 02:00",
           "enabled": true,
-          "id": 576,
+          "id": 610,
           "is_system": true,
           "kind": "cron",
           "name": "feed-pulse-02"
@@ -157,7 +163,7 @@
         {
           "cadence": "每天 03:00",
           "enabled": true,
-          "id": 577,
+          "id": 611,
           "is_system": true,
           "kind": "cron",
           "name": "feed-pulse-03"
@@ -165,7 +171,7 @@
         {
           "cadence": "每天 04:00",
           "enabled": true,
-          "id": 578,
+          "id": 612,
           "is_system": true,
           "kind": "cron",
           "name": "feed-pulse-04"
@@ -173,7 +179,7 @@
         {
           "cadence": "每天 05:00",
           "enabled": true,
-          "id": 579,
+          "id": 613,
           "is_system": true,
           "kind": "cron",
           "name": "feed-pulse-05"
@@ -181,7 +187,7 @@
         {
           "cadence": "每天 06:00",
           "enabled": true,
-          "id": 580,
+          "id": 614,
           "is_system": true,
           "kind": "cron",
           "name": "feed-pulse-06"
@@ -189,7 +195,7 @@
         {
           "cadence": "每天 07:00",
           "enabled": true,
-          "id": 581,
+          "id": 615,
           "is_system": true,
           "kind": "cron",
           "name": "feed-pulse-07"
@@ -197,7 +203,7 @@
         {
           "cadence": "每天 08:00",
           "enabled": true,
-          "id": 582,
+          "id": 616,
           "is_system": true,
           "kind": "cron",
           "name": "feed-pulse-08"
@@ -205,7 +211,7 @@
         {
           "cadence": "每天 09:00",
           "enabled": true,
-          "id": 583,
+          "id": 617,
           "is_system": true,
           "kind": "cron",
           "name": "feed-pulse-09"
@@ -213,7 +219,7 @@
         {
           "cadence": "每天 10:00",
           "enabled": true,
-          "id": 584,
+          "id": 618,
           "is_system": true,
           "kind": "cron",
           "name": "feed-pulse-10"
@@ -221,7 +227,7 @@
         {
           "cadence": "每天 11:00",
           "enabled": true,
-          "id": 585,
+          "id": 619,
           "is_system": true,
           "kind": "cron",
           "name": "feed-pulse-11"
@@ -229,7 +235,7 @@
         {
           "cadence": "每天 12:00",
           "enabled": true,
-          "id": 586,
+          "id": 620,
           "is_system": true,
           "kind": "cron",
           "name": "feed-pulse-12"
@@ -237,7 +243,7 @@
         {
           "cadence": "每天 13:00",
           "enabled": true,
-          "id": 587,
+          "id": 621,
           "is_system": true,
           "kind": "cron",
           "name": "feed-pulse-13"
@@ -245,7 +251,7 @@
         {
           "cadence": "每天 14:00",
           "enabled": true,
-          "id": 588,
+          "id": 622,
           "is_system": true,
           "kind": "cron",
           "name": "feed-pulse-14"
@@ -253,7 +259,7 @@
         {
           "cadence": "每天 15:00",
           "enabled": true,
-          "id": 589,
+          "id": 623,
           "is_system": true,
           "kind": "cron",
           "name": "feed-pulse-15"
@@ -261,7 +267,7 @@
         {
           "cadence": "每天 16:00",
           "enabled": true,
-          "id": 590,
+          "id": 624,
           "is_system": true,
           "kind": "cron",
           "name": "feed-pulse-16"
@@ -269,7 +275,7 @@
         {
           "cadence": "每天 17:00",
           "enabled": true,
-          "id": 591,
+          "id": 625,
           "is_system": true,
           "kind": "cron",
           "name": "feed-pulse-17"
@@ -277,7 +283,7 @@
         {
           "cadence": "每天 18:00",
           "enabled": true,
-          "id": 592,
+          "id": 626,
           "is_system": true,
           "kind": "cron",
           "name": "feed-pulse-18"
@@ -285,7 +291,7 @@
         {
           "cadence": "每天 19:00",
           "enabled": true,
-          "id": 593,
+          "id": 627,
           "is_system": true,
           "kind": "cron",
           "name": "feed-pulse-19"
@@ -293,7 +299,7 @@
         {
           "cadence": "每天 20:00",
           "enabled": true,
-          "id": 594,
+          "id": 628,
           "is_system": true,
           "kind": "cron",
           "name": "feed-pulse-20"
@@ -301,7 +307,7 @@
         {
           "cadence": "每天 21:00",
           "enabled": true,
-          "id": 595,
+          "id": 629,
           "is_system": true,
           "kind": "cron",
           "name": "feed-pulse-21"
@@ -309,7 +315,7 @@
         {
           "cadence": "每天 22:00",
           "enabled": true,
-          "id": 596,
+          "id": 630,
           "is_system": true,
           "kind": "cron",
           "name": "feed-pulse-22"
@@ -317,7 +323,7 @@
         {
           "cadence": "每天 23:00",
           "enabled": true,
-          "id": 597,
+          "id": 631,
           "is_system": true,
           "kind": "cron",
           "name": "feed-pulse-23"
@@ -325,7 +331,7 @@
         {
           "cadence": "每 30 分钟",
           "enabled": true,
-          "id": 598,
+          "id": 632,
           "is_system": false,
           "kind": "heartbeat",
           "name": "heartbeat"
@@ -333,7 +339,7 @@
         {
           "cadence": "每天 08:42",
           "enabled": true,
-          "id": 599,
+          "id": 633,
           "is_system": false,
           "kind": "cron",
           "name": "muse-yong-liang-daily-refresh"
@@ -341,7 +347,7 @@
         {
           "cadence": "每周一次",
           "enabled": true,
-          "id": 600,
+          "id": 634,
           "is_system": true,
           "kind": "cron",
           "name": "profile-image"
@@ -349,7 +355,7 @@
         {
           "cadence": "每天 08:34",
           "enabled": true,
-          "id": 601,
+          "id": 635,
           "is_system": false,
           "kind": "cron",
           "name": "quan-wang-lun-tan-daily-refresh"
@@ -357,7 +363,7 @@
         {
           "cadence": "每 30 分钟",
           "enabled": true,
-          "id": 602,
+          "id": 636,
           "is_system": false,
           "kind": "cron",
           "name": "scrapling-monitor-patrol"
@@ -365,7 +371,7 @@
         {
           "cadence": "每天 14:00",
           "enabled": true,
-          "id": 572,
+          "id": 606,
           "is_system": false,
           "kind": "cron",
           "name": "免费抽奖搜索 · 午 14:00"
@@ -373,7 +379,7 @@
         {
           "cadence": "每天 08:00",
           "enabled": true,
-          "id": 571,
+          "id": 605,
           "is_system": false,
           "kind": "cron",
           "name": "免费抽奖搜索 · 早 08:00"
@@ -381,7 +387,7 @@
         {
           "cadence": "每天 20:00",
           "enabled": true,
-          "id": 573,
+          "id": 607,
           "is_system": false,
           "kind": "cron",
           "name": "免费抽奖搜索 · 晚 20:00"
@@ -389,7 +395,7 @@
         {
           "cadence": "每天 22:00",
           "enabled": true,
-          "id": 570,
+          "id": 604,
           "is_system": false,
           "kind": "cron",
           "name": "免费抽奖日报 · 22:00"
@@ -397,7 +403,7 @@
         {
           "cadence": "每天 10:11",
           "enabled": true,
-          "id": 569,
+          "id": 603,
           "is_system": false,
           "kind": "cron",
           "name": "百度网盘云添加：每天提交一条磁力"

@@ -125,7 +125,7 @@
           "prizeCount": null,
           "prizeValue": null,
           "sourceLink": "http://weibo.com/ttarticle/x/m/geoshow/id/2309405371367204978771?domain=local",
-          "status": "pending",
+          "status": "expired",
           "title": "抖音「了不起的中国菜」万份招牌菜免单抽奖"
         },
         {
@@ -179,7 +179,7 @@
           "prizeCount": 1,
           "prizeValue": null,
           "sourceLink": "https://gleam.io/giveaways/45O7L",
-          "status": "pending",
+          "status": "expired",
           "title": "SKIO Music 800美元插件抽奖"
         },
         {
@@ -485,7 +485,7 @@
           "prizeCount": 3,
           "prizeValue": null,
           "sourceLink": "https://giveawaybase.com/razer-reclusa-x-mini-65-giveaway/",
-          "status": "pending",
+          "status": "expired",
           "title": "Razer 圣诞降临历 Day 3：猜歌赢键盘"
         },
         {
@@ -521,7 +521,7 @@
           "prizeCount": 1,
           "prizeValue": null,
           "sourceLink": "https://www.razer.com/campaigns/advent-calendar",
-          "status": "pending",
+          "status": "expired",
           "title": "Razer 圣诞降临历 Grand Raffle：7件套沉浸电竞套装"
         },
         {
@@ -1295,7 +1295,7 @@
           "prizeCount": 1,
           "prizeValue": null,
           "sourceLink": "https://vast.gg/CampaignsDetailed/87000d32-0a81-4fb3-bdf2-10c42b095654",
-          "status": "pending",
+          "status": "expired",
           "title": "HotDropFPS 十二月直播抽奖 #54：RTX 5060游戏整机"
         },
         {
@@ -2015,7 +2015,7 @@
           "prizeCount": null,
           "prizeValue": null,
           "sourceLink": "https://weibo.com/2/detail/5365876299926401",
-          "status": "pending",
+          "status": "expired",
           "title": "微博抽奖平台：12月15日抽乐瓜靠垫+螺丝刀套装"
         },
         {
@@ -2069,7 +2069,7 @@
           "prizeCount": 1,
           "prizeValue": null,
           "sourceLink": "https://pluginsmasters.com/pages/christmas-giveaway",
-          "status": "pending",
+          "status": "expired",
           "title": "PluginsMasters 圣诞抽奖：Avid MBOX Studio 声卡"
         },
         {
@@ -2087,7 +2087,7 @@
           "prizeCount": 1,
           "prizeValue": null,
           "sourceLink": "https://gleam.io/8rFTP/killuminate-giveaway",
-          "status": "pending",
+          "status": "expired",
           "title": "NOVECT KILLUMINATE 抽奖：《海市蜃楼之馆》典藏版"
         },
         {
@@ -2105,7 +2105,7 @@
           "prizeCount": 3,
           "prizeValue": null,
           "sourceLink": "https://sweepsatlas.com/sweeps/attack-shark-rs6-ultra-mouse-giveaway-241411",
-          "status": "pending",
+          "status": "expired",
           "title": "ATTACK SHARK 周抽奖 Week 50：RS6 Ultra鼠标×3"
         },
         {
@@ -2537,7 +2537,7 @@
           "prizeCount": 5,
           "prizeValue": 10,
           "sourceLink": "https://www.honor.com/cngm/club/topicdetail/topicid-3766595686367233/",
-          "status": "pending",
+          "status": "expired",
           "title": "荣耀游戏中心12月签到晒时长抽10元京东卡×5"
         },
         {
@@ -3041,7 +3041,7 @@
           "prizeCount": 1,
           "prizeValue": null,
           "sourceLink": "https://www.moonsift.com/christmas-wishlist/competition/official-terms",
-          "status": "pending",
+          "status": "expired",
           "title": "Moonsift 圣诞心愿单抽奖：500美元（今天截止）"
         },
         {
@@ -3115,6 +3115,150 @@
           "sourceLink": "https://nscodes.tappalm.com/giveaway-rules/",
           "status": "pending",
           "title": "Tappalm Codes 每月抽奖：25美元数字礼品卡×3"
+        },
+        {
+          "claimedValue": null,
+          "deadlineAt": "2026-12-18T04:00:00.000Z",
+          "discoveredOn": "2026-12-16",
+          "drawAt": "2026-12-18T04:00:00.000Z",
+          "howTo": "在TapTap关注并预约《乡村骑士》，在本活动帖留言即参与系统抽奖",
+          "id": 175,
+          "link": "https://www.taptap.cn/moment/872117977237949009",
+          "note": "12月18日12:00截止并系统自动开奖；中奖礼包码有效期至12月25日23:59，过期无效；每人最多中一次",
+          "organizer": "《乡村骑士》制作组",
+          "platform": "TapTap",
+          "prize": "永久免广告卡×300份",
+          "prizeCount": 300,
+          "prizeValue": null,
+          "sourceLink": "https://www.taptap.cn/moment/872117977237949009",
+          "status": "pending",
+          "title": "《乡村骑士》预约抽永久免广告卡×300"
+        },
+        {
+          "claimedValue": null,
+          "deadlineAt": "2026-12-25T15:59:00.000Z",
+          "discoveredOn": "2026-12-16",
+          "drawAt": null,
+          "howTo": "小红书关注@京东数码大玩家，在活动笔记下留言分享送礼心愿，并点赞、收藏",
+          "id": 176,
+          "link": "https://mobile.zol.com.cn/1284/12844829.html",
+          "note": "只能在小红书App内参加，这条链接是活动报道页；报道说京东3C数码礼遇季至12月25日，心愿征集为活动期间活动，参加前在活动笔记里再确认截止时间",
+          "organizer": "京东",
+          "platform": "小红书",
+          "prize": "价值3500元森海塞尔80周年限量版礼盒×1，耳机、音响等数码好礼（价值100元起）×5",
+          "prizeCount": 6,
+          "prizeValue": 3500,
+          "sourceLink": "https://mobile.zol.com.cn/1284/12844829.html",
+          "status": "pending",
+          "title": "京东小红书「送礼心愿征集计划」抽0元数码盲盒"
+        },
+        {
+          "claimedValue": null,
+          "deadlineAt": "2027-01-01T07:59:00.000Z",
+          "discoveredOn": "2026-12-16",
+          "drawAt": null,
+          "howTo": "通过MSI官网的Gleam链接进入，评论2026年最佳游戏体验并完成免费动作；可每天参加",
+          "id": 177,
+          "link": "https://gleam.io/hbpHY/2026-12-days-to-get-lucky-giveaway",
+          "note": "MSI官网明说12份硬件大奖仅限美国居民，亚马逊卡资格官网未单列，参加前先看Gleam规则；12月31日截止（具体时区以Gleam页为准）",
+          "organizer": "MSI 微星",
+          "platform": "品牌官网 + Gleam",
+          "prize": "12月14-25日每天揭晓1份MSI硬件奖品（共12份），另抽40名各得100美元亚马逊礼品卡",
+          "prizeCount": 52,
+          "prizeValue": null,
+          "sourceLink": "https://us.msi.com/Promotion/12DaysToGetLucky-2026",
+          "status": "pending",
+          "title": "MSI 12 Days to Get Lucky：12份硬件大奖+100美元亚马逊卡×40"
+        },
+        {
+          "claimedValue": null,
+          "deadlineAt": "2026-12-17T07:59:00.000Z",
+          "discoveredOn": "2026-12-16",
+          "drawAt": null,
+          "howTo": "在Gleam活动页按步骤完成免费动作获得抽奖机会，不用购买；多做动作可解锁额外机会",
+          "id": 178,
+          "link": "https://gleam.io/DQurz/attack-shark-christmas-giveaway-round-2",
+          "note": "条款写全球可参加、无需购买；12月16日23:59美西截止（北京时间12月17日15:59），12月17日随机抽选；奖品估值条款分别标232/469/200美元，口径不清，价值留空",
+          "organizer": "ATTACK SHARK",
+          "platform": "Gleam",
+          "prize": "F1 AIR鼠标×2、R5 TURBO×2、SHARK鲨鱼玩偶×10（共14名）",
+          "prizeCount": 14,
+          "prizeValue": null,
+          "sourceLink": "https://gleamfinder.com/giveaway/DQurz/attack-shark-christmas-giveaway-round",
+          "status": "pending",
+          "title": "ATTACK SHARK 圣诞抽奖 Round 2：F1 AIR鼠标×2、R5 TURBO×2、鲨鱼玩偶×10"
+        },
+        {
+          "claimedValue": null,
+          "deadlineAt": "2027-01-01T04:59:00.000Z",
+          "discoveredOn": "2026-12-16",
+          "drawAt": null,
+          "howTo": "在Gleam活动页填表并完成免费动作参与，不用购买",
+          "id": 179,
+          "link": "https://gleam.io/jezQT/sallys-baking-challenge-december-2026",
+          "note": "条款写全球18岁以上可参加、无需购买；12月31日23:59美东截止（北京时间2027年1月1日12:59）；中奖通知后3天内要认领；亚马逊礼品卡留意地区使用限制",
+          "organizer": "Sally's Baking Addiction LLC",
+          "platform": "Gleam",
+          "prize": "250美元亚马逊礼品卡×1",
+          "prizeCount": 1,
+          "prizeValue": null,
+          "sourceLink": "https://gleamfinder.com/giveaway/jezQT/sallys-baking-challenge-december",
+          "status": "pending",
+          "title": "Sally's Baking 12月抽奖：250美元亚马逊礼品卡×1"
+        },
+        {
+          "claimedValue": null,
+          "deadlineAt": "2026-12-25T15:59:00.000Z",
+          "discoveredOn": "2026-12-16",
+          "drawAt": null,
+          "howTo": "微博关注@luckincoffee瑞幸咖啡，并转发该条活动内容",
+          "id": 180,
+          "link": "https://www.sina.cn/news/detail/5375376961833740.html",
+          "note": "活动时间12月12日-12月25日；链接是微博内容的新浪页，参加在微博里完成；截止时刻按12月25日23:59（北京时间）记",
+          "organizer": "瑞幸咖啡（luckincoffee）",
+          "platform": "微博",
+          "prize": "瑞幸×原神联名保温杯×5（5位获奖）",
+          "prizeCount": 5,
+          "prizeValue": null,
+          "sourceLink": "https://www.sina.cn/news/detail/5375376961833740.html",
+          "status": "pending",
+          "title": "瑞幸×原神联名：关注+转发抽保温杯×5"
+        },
+        {
+          "claimedValue": null,
+          "deadlineAt": "2026-12-22T15:59:00.000Z",
+          "discoveredOn": "2026-12-16",
+          "drawAt": null,
+          "howTo": "在Gleam活动页用邮箱或页面列出的方式登录，完成页面免费任务获得抽奖机会，不用购买",
+          "id": 181,
+          "link": "https://gleam.io/J3jAp/christmas-giveaway",
+          "note": "全球可参加；来源页只写12月22日截止、没写具体时刻，截止时刻按当天23:59（北京时间）记，参加前以Gleam页为准",
+          "organizer": "MAMBASNAKE",
+          "platform": "Gleam",
+          "prize": "MAMBASNAKE M5 Ultra无线游戏鼠标×1、M82 HE键盘×1、M1鼠标×1",
+          "prizeCount": 1,
+          "prizeValue": null,
+          "sourceLink": "https://giveawaybase.com/mambasnake-m5-ultra-christmas-giveaway/",
+          "status": "pending",
+          "title": "MAMBASNAKE 圣诞抽奖：M5 Ultra鼠标+M82 HE键盘+M1鼠标"
+        },
+        {
+          "claimedValue": null,
+          "deadlineAt": "2026-12-22T15:59:00.000Z",
+          "discoveredOn": "2026-12-16",
+          "drawAt": null,
+          "howTo": "打开GameSir圣诞活动页，点参与按钮、登录GameSir账号并完成页面免费任务；每天回来可多拿机会，不用购买",
+          "id": 182,
+          "link": "https://gamesir.com/es/events/christmas-2026?giveaway=day-2#giveaways",
+          "note": "全球可参加；来源标题写12份手柄奖品、正文只列1款手柄，份数没核实清故留空；只写12月22日截止，时刻按当天23:59（北京时间）记，以官网为准",
+          "organizer": "GameSir",
+          "platform": "品牌官网",
+          "prize": "GameSir T7 Pro Sugar Whirl Xbox无线手柄",
+          "prizeCount": null,
+          "prizeValue": null,
+          "sourceLink": "https://giveawaybase.com/win-1-of-12-gamesir-gaming-controller-prizes-from-gamesir/",
+          "status": "pending",
+          "title": "GameSir 圣诞抽奖：T7 Pro Sugar Whirl手柄"
         }
       ]
     }
