@@ -1,0 +1,21 @@
+{
+  "actions": {
+    "getstate": {
+      "marks": [],
+      "pool": [],
+      "status": {
+        "asOf": null,
+        "attemptedAt": null,
+        "error": null,
+        "items": {},
+        "key": "pool-heat",
+        "late": false,
+        "running": false,
+        "runningUntil": null
+      }
+    }
+  },
+  "exported_at": "2026-12-20",
+  "name": "TikTok监控雷达",
+  "slug": "tiktokjian-kong-lei-da"
+}

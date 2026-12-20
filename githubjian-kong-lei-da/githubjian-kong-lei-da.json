@@ -1,0 +1,49 @@
+{
+  "actions": {
+    "getstate": {
+      "marks": [],
+      "pool": [
+        {
+          "addedAt": "2026-12-19T21:11:30.693Z",
+          "category": "claude",
+          "deltaSinceAdded": null,
+          "deltaSincePrev": null,
+          "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+          "forks": 120663,
+          "fullName": "morluto/rea",
+          "homepage": "",
+          "htmlUrl": "https://github.com/morluto/rea",
+          "id": 1,
+          "language": "TypeScript",
+          "lastSnapshotAt": "2026-12-19T21:11:30.719Z",
+          "license": "MIT",
+          "snapshotCount": 1,
+          "stars": 504733,
+          "topics": [
+            "agent-skills",
+            "ai",
+            "android",
+            "claude-code",
+            "cli",
+            "cpp",
+            "dsh-plugin",
+            "html"
+          ]
+        }
+      ],
+      "status": {
+        "asOf": null,
+        "attemptedAt": null,
+        "error": null,
+        "items": {},
+        "key": "pool-stars",
+        "late": false,
+        "running": false,
+        "runningUntil": null
+      }
+    }
+  },
+  "exported_at": "2026-12-20",
+  "name": "GitHub监控雷达",
+  "slug": "githubjian-kong-lei-da"
+}

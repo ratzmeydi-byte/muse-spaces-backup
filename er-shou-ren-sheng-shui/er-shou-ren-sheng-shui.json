@@ -1,0 +1,18 @@
+{
+  "actions": {
+    "getstate": {
+      "marks": [],
+      "practice": {
+        "step1": "",
+        "step2": "",
+        "step3": "",
+        "step4": "",
+        "tax": "",
+        "updatedAt": null
+      }
+    }
+  },
+  "exported_at": "2026-12-20",
+  "name": "二手人生税",
+  "slug": "er-shou-ren-sheng-shui"
+}
