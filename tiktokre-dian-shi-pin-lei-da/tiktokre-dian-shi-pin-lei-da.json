@@ -4,8 +4,8 @@
       "marks": [],
       "pool": [],
       "status": {
-        "asOf": null,
-        "attemptedAt": null,
+        "asOf": "2026-12-20T02:11:50.478Z",
+        "attemptedAt": "2026-12-20T02:11:50.391Z",
         "error": null,
         "items": {},
         "key": "pool-heat",

@@ -629,7 +629,7 @@
           "prizeCount": 3,
           "prizeValue": 10,
           "sourceLink": "https://www.taptap.cn/moment/872834358623341670?group_id=1662900",
-          "status": "pending",
+          "status": "expired",
           "title": "《宝宝西游 2》预约有礼抽10元京东E卡"
         },
         {
@@ -1313,7 +1313,7 @@
           "prizeCount": 5,
           "prizeValue": 200,
           "sourceLink": "https://www.taptap.cn/moment/872800003985248007?group_id=1471147",
-          "status": "pending",
+          "status": "expired",
           "title": "《野兽朋友们之大转盘》预约抽京东卡＋正版周边"
         },
         {
@@ -3925,6 +3925,78 @@
           "sourceLink": "https://sina.cn/news/detail/5377450194503234.html",
           "status": "pending",
           "title": "浙江卫视抽丞磊签名照×1"
+        },
+        {
+          "claimedValue": null,
+          "deadlineAt": "2026-12-31T15:59:00.000Z",
+          "discoveredOn": "2026-12-20",
+          "drawAt": "2026-12-31T15:59:00.000Z",
+          "howTo": "转发+点赞+评论LOVO乐蜗家纺这条微博",
+          "id": 220,
+          "link": "https://weibo.com/2/detail/5376382173447026",
+          "note": "12月31日抽1位；原微博页面打开时正文显示不全，参加前再核对一次",
+          "organizer": "LOVO乐蜗家纺 × TOUTOU透透",
+          "platform": "微博",
+          "prize": "跨年联合礼包（LOVO糖果抱枕毯×1+TOUTOU羊羊得亿钱包礼盒×1）",
+          "prizeCount": 1,
+          "prizeValue": null,
+          "sourceLink": "https://weibo.com/2/detail/5376382173447026",
+          "status": "pending",
+          "title": "LOVO×TOUTOU透透跨年抽奖：抱枕毯+钱包礼盒"
+        },
+        {
+          "claimedValue": null,
+          "deadlineAt": "2026-12-25T15:59:00.000Z",
+          "discoveredOn": "2026-12-20",
+          "drawAt": null,
+          "howTo": "在Gleam页填姓名邮箱，完成关注Instagram/Facebook/X等免费动作",
+          "id": 221,
+          "link": "https://gleam.io/7C5VU/12-days-of-christmas-gifts-part-02",
+          "note": "页面只写12月25日截止，具体时间以Gleam页为准；亚马逊礼品卡面额未标",
+          "organizer": "LISEN",
+          "platform": "Gleam",
+          "prize": "VIVOHOME台式搅拌机+LISEN Qi2.2 MagSafe充电宝+亚马逊礼品卡（整套，官方标约250美元）×1",
+          "prizeCount": 1,
+          "prizeValue": null,
+          "sourceLink": "https://www.wowsweepstakes.com/directory/150928-lisen-12-days-of-christmas-gifts-part-02-giveaway",
+          "status": "pending",
+          "title": "LISEN 圣诞12天 Part 02：抽搅拌机+充电宝+亚马逊礼品卡"
+        },
+        {
+          "claimedValue": null,
+          "deadlineAt": "2026-12-25T15:59:00.000Z",
+          "discoveredOn": "2026-12-20",
+          "drawAt": null,
+          "howTo": "在Gleam页登录并完成免费任务，每天可多拿机会",
+          "id": 222,
+          "link": "https://gleam.io/fn1d5/biqu-christmas-giveaway",
+          "note": "全球可参加；页面只写12月25日截止，具体时间以Gleam页为准",
+          "organizer": "BIQU",
+          "platform": "Gleam",
+          "prize": "BIQU PopStation mini×1；PopCap+CryoGrip Pro打印板+50美元券礼包×2；PopKnomi+PLA耗材+30美元券礼包×3",
+          "prizeCount": 6,
+          "prizeValue": null,
+          "sourceLink": "https://giveawaybase.com/biqu-popstation-mini-giveaway/",
+          "status": "pending",
+          "title": "BIQU 圣诞抽奖：PopStation mini耗材柜+配件礼包"
+        },
+        {
+          "claimedValue": null,
+          "deadlineAt": "2026-12-20T12:00:00.000Z",
+          "discoveredOn": "2026-12-20",
+          "drawAt": "2026-12-20T12:00:00.000Z",
+          "howTo": "关注发帖账号，预约《给大肥鱼打工》，在活动帖下留言",
+          "id": 223,
+          "link": "https://www.taptap.cn/moment/882322042613923899",
+          "note": "今晚20:00 TapTap自动开奖，想参加尽快",
+          "organizer": "《给大肥鱼打工》游戏官方",
+          "platform": "TapTap",
+          "prize": "10元京东E卡×5",
+          "prizeCount": 5,
+          "prizeValue": 10,
+          "sourceLink": "https://www.taptap.cn/moment/882322042613923899",
+          "status": "pending",
+          "title": "《给大肥鱼打工》预约抽10元京东E卡×5（今晚8点开奖）"
         }
       ]
     }

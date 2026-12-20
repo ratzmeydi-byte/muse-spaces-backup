@@ -1,0 +1,249 @@
+{
+  "actions": {
+    "getstate": {
+      "countries": [
+        {
+          "forums": [
+            {
+              "homeUrl": "https://www.zhihu.com/hot",
+              "key": "zhihu",
+              "manual": false,
+              "name": "知乎热榜",
+              "note": "知乎官方热榜，按热度排"
+            }
+          ],
+          "key": "china",
+          "name": "中国"
+        },
+        {
+          "forums": [
+            {
+              "homeUrl": "https://www.reddit.com/r/popular/",
+              "key": "reddit-us",
+              "manual": false,
+              "name": "Reddit（红迪）",
+              "note": "走公开档案接口拉的，赞数会更新，但比原站晚 1–2 天"
+            },
+            {
+              "homeUrl": "https://www.quora.com/",
+              "key": "quora-us",
+              "manual": true,
+              "name": "Quora",
+              "note": "Quora 把自动拉取拦死了，这里拉不到，不编数据。点主页自己去看热门。"
+            }
+          ],
+          "key": "usa",
+          "name": "美国"
+        },
+        {
+          "forums": [
+            {
+              "homeUrl": "https://www.5ch.io/",
+              "key": "5ch",
+              "manual": false,
+              "name": "5ch",
+              "note": "日本最大的匿名论坛，看新闻速报+和嫌储两个最热的板，按回帖数排"
+            },
+            {
+              "homeUrl": "https://chiebukuro.yahoo.co.jp/",
+              "key": "chiebukuro",
+              "manual": false,
+              "name": "Yahoo!知恵袋",
+              "note": "日本版知乎问答，首页正在被回答的热门问题"
+            }
+          ],
+          "key": "japan",
+          "name": "日本"
+        },
+        {
+          "forums": [
+            {
+              "homeUrl": "https://gall.dcinside.com/board/lists/?id=dcbest",
+              "key": "dcinside",
+              "manual": false,
+              "name": "DCinside 实时最佳",
+              "note": "韩国最大论坛的实时热门帖，按推荐数排"
+            },
+            {
+              "homeUrl": "https://kin.naver.com/",
+              "key": "naverkin",
+              "manual": false,
+              "name": "Naver 지식iN（知识人）",
+              "note": "韩国版百度知道，首页热门问题，按浏览数排"
+            }
+          ],
+          "key": "korea",
+          "name": "韩国"
+        },
+        {
+          "forums": [
+            {
+              "homeUrl": "https://www.ptt.cc/bbs/Gossiping/index.html",
+              "key": "ptt",
+              "manual": false,
+              "name": "PTT 八卦板",
+              "note": "PTT 原站拦自动拉取，经网页版镜像拉的，按推文数排，链接回原站"
+            },
+            {
+              "homeUrl": "https://www.dcard.tw/f/trending",
+              "key": "dcard",
+              "manual": false,
+              "name": "Dcard",
+              "note": "Dcard 直连被拦，这是搜索抓到的近期帖，不是官方热榜"
+            }
+          ],
+          "key": "taiwan",
+          "name": "台湾"
+        },
+        {
+          "forums": [
+            {
+              "homeUrl": "https://lihkg.com/category/1",
+              "key": "lihkg",
+              "manual": false,
+              "name": "LIHKG（连登）",
+              "note": "连登直连被拦，这是搜索抓到的近期帖，不是官方热榜"
+            }
+          ],
+          "key": "hongkong",
+          "name": "香港"
+        },
+        {
+          "forums": [
+            {
+              "homeUrl": "https://pantip.com/",
+              "key": "pantip",
+              "manual": false,
+              "name": "Pantip",
+              "note": "泰国人自己的大论坛，首页实时帖（Pantip Realtime），按回复数排"
+            },
+            {
+              "homeUrl": "https://www.reddit.com/r/Thailand/",
+              "key": "reddit-th",
+              "manual": false,
+              "name": "Reddit 泰国区",
+              "note": "走公开档案接口拉的，赞数会更新，但比原站晚 1–2 天"
+            }
+          ],
+          "key": "thailand",
+          "name": "泰国"
+        },
+        {
+          "forums": [
+            {
+              "homeUrl": "https://forum.lowyat.net/Kopitiam",
+              "key": "lowyat",
+              "manual": false,
+              "name": "Lowyat 茶室版（Kopitiam）",
+              "note": "马来西亚人闲聊吹水的地方，英语混马来语，最近有人回复的在前"
+            },
+            {
+              "homeUrl": "https://www.reddit.com/r/malaysia/",
+              "key": "reddit-my",
+              "manual": false,
+              "name": "Reddit 马来西亚区",
+              "note": "走公开档案接口拉的，赞数会更新，但比原站晚 1–2 天"
+            },
+            {
+              "homeUrl": "https://cforum.cari.com.my/",
+              "key": "cari",
+              "manual": true,
+              "name": "Cari 佳礼论坛",
+              "note": "马来西亚华人论坛，但它把自动拉取拦死了，这里拉不到，不编数据。点主页自己去看。"
+            }
+          ],
+          "key": "malaysia",
+          "name": "马来西亚"
+        },
+        {
+          "forums": [
+            {
+              "homeUrl": "https://www.reddit.com/r/unitedkingdom/",
+              "key": "reddit-uk",
+              "manual": false,
+              "name": "Reddit 英国区",
+              "note": "走公开档案接口拉的，赞数会更新，但比原站晚 1–2 天"
+            },
+            {
+              "homeUrl": "https://www.mumsnet.com/talk/active",
+              "key": "mumsnet",
+              "manual": false,
+              "name": "Mumsnet",
+              "note": "英国妈妈们的论坛，正在热聊的帖子，按回复数排"
+            }
+          ],
+          "key": "uk",
+          "name": "英国"
+        },
+        {
+          "forums": [
+            {
+              "homeUrl": "https://www.reddit.com/r/france/",
+              "key": "reddit-fr",
+              "manual": false,
+              "name": "Reddit 法国区",
+              "note": "走公开档案接口拉的，赞数会更新，但比原站晚 1–2 天"
+            },
+            {
+              "homeUrl": "https://www.jeuxvideo.com/forums.htm",
+              "key": "jeuxvideo",
+              "manual": true,
+              "name": "JeuxVideo.com",
+              "note": "法国年轻人最火的论坛（Blabla 18-25 ans 版），但从这里连不上它，拉不到，不编数据。点主页自己去看。"
+            }
+          ],
+          "key": "france",
+          "name": "法国"
+        },
+        {
+          "forums": [
+            {
+              "homeUrl": "https://www.reddit.com/r/india/",
+              "key": "reddit-in",
+              "manual": false,
+              "name": "Reddit 印度区",
+              "note": "走公开档案接口拉的，赞数会更新，但比原站晚 1–2 天"
+            },
+            {
+              "homeUrl": "https://www.quora.com/",
+              "key": "quora-in",
+              "manual": true,
+              "name": "Quora（印度人用得很多）",
+              "note": "Quora 把自动拉取拦死了，这里拉不到，不编数据。点主页自己去看热门。"
+            }
+          ],
+          "key": "india",
+          "name": "印度"
+        },
+        {
+          "forums": [
+            {
+              "homeUrl": "https://www.reddit.com/r/brasil/",
+              "key": "reddit-br",
+              "manual": false,
+              "name": "Reddit 巴西区",
+              "note": "走公开档案接口拉的，赞数会更新，但比原站晚 1–2 天"
+            }
+          ],
+          "key": "brazil",
+          "name": "巴西"
+        }
+      ],
+      "marks": [],
+      "pool": [],
+      "status": {
+        "asOf": null,
+        "attemptedAt": null,
+        "error": null,
+        "items": {},
+        "key": "pool-heat",
+        "late": false,
+        "running": false,
+        "runningUntil": null
+      }
+    }
+  },
+  "exported_at": "2026-12-20",
+  "name": "各国论坛热点雷达",
+  "slug": "ge-guo-lun-tan-re-dian-lei-da"
+}

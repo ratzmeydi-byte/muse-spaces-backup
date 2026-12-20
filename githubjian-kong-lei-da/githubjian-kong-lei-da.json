@@ -6,19 +6,19 @@
         {
           "addedAt": "2026-12-19T21:11:30.693Z",
           "category": "claude",
-          "deltaSinceAdded": null,
-          "deltaSincePrev": null,
+          "deltaSinceAdded": 118,
+          "deltaSincePrev": 118,
           "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-          "forks": 120663,
+          "forks": 120684,
           "fullName": "morluto/rea",
-          "homepage": "",
+          "homepage": "https://rea.tools",
           "htmlUrl": "https://github.com/morluto/rea",
           "id": 1,
           "language": "TypeScript",
-          "lastSnapshotAt": "2026-12-19T21:11:30.719Z",
+          "lastSnapshotAt": "2026-12-20T02:11:52.024Z",
           "license": "MIT",
-          "snapshotCount": 1,
-          "stars": 504733,
+          "snapshotCount": 2,
+          "stars": 504851,
           "topics": [
             "agent-skills",
             "ai",
@@ -32,10 +32,15 @@
         }
       ],
       "status": {
-        "asOf": null,
-        "attemptedAt": null,
+        "asOf": "2026-12-20T02:11:52.117Z",
+        "attemptedAt": "2026-12-20T02:11:50.900Z",
         "error": null,
-        "items": {},
+        "items": {
+          "repo-1": {
+            "asOf": "2026-12-20T02:11:52.096Z",
+            "error": null
+          }
+        },
         "key": "pool-stars",
         "late": false,
         "running": false,
